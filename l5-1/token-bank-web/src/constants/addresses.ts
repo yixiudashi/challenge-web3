@@ -1,0 +1,2 @@
+export const TokenAddress = '0x2a75a9AfF7d909002fc458b765CB92F47350464B'
+export const TokenBankAddress = '0x0753ba18e716B0B4fA42aD0e66FdbBCcA0392A20'
