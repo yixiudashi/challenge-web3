@@ -1,0 +1,8 @@
+// Token deployed at:  0x4D54a6d9960789eDe5e4BEc04A9Ae614a674A34a
+// TokenBank deployed at:  0x867255949bbD9ba0F746c301707833BEd1b5C829
+// MNFT deployed at:  0x71dcB27DD14fd4Dde5Ab60829Eb1aB38D84194f8
+// MNFTMarket deployed at:  0xC12905b187686F757E03EcaA85cEBb83a418A240
+export const TokenAddress = '0x4D54a6d9960789eDe5e4BEc04A9Ae614a674A34a'
+export const TokenBankAddress = '0x867255949bbD9ba0F746c301707833BEd1b5C829'
+export const MNFTAddress = '0x71dcB27DD14fd4Dde5Ab60829Eb1aB38D84194f8'
+export const MNFTMarketAddress = '0xC12905b187686F757E03EcaA85cEBb83a418A240'
