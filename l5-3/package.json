@@ -1,0 +1,30 @@
+{
+  "name": "l5-3",
+  "version": "1.0.0",
+  "description": "基于 Commander 的命令行工具模板",
+  "main": "dist/index.js",
+  "bin": {
+    "l5-3": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "pnpm build && node dist/index.js",
+    "dev": "pnpm build && node dist/index.js",
+    "cli": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "@inquirer/prompts": "^8.2.0",
+    "commander": "^14.0.3",
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

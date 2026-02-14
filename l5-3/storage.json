@@ -1,0 +1,31 @@
+{
+  "networkList": [
+    {
+      "chainId": 1000,
+      "name": "anvil",
+      "rpcUrl": "http://127.0.0.1:8545"
+    }
+  ],
+  "walletList": [
+    {
+      "name": "test1",
+      "address": "0xe7240e969a2fF71986606E0fCaA4572c0f6AE921",
+      "privateKey": "0xc7fc6134d839cb2b4ebe5161e33da4eca62802d89a8496a5427f8ab515c7a5eb"
+    },
+    {
+      "name": "avail1",
+      "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "privateKey": "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80"
+    }
+  ],
+  "currentWallet": {
+    "name": "avail1",
+    "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "privateKey": "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80"
+  },
+  "currentNetwork": {
+    "chainId": 1000,
+    "name": "anvil",
+    "rpcUrl": "http://127.0.0.1:8545"
+  }
+}
