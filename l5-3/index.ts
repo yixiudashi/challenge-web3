@@ -87,6 +87,8 @@ const selectWallet = async (): Promise<Wallet> => {
 
 const TIMEOUT_SENTINEL = Symbol('WaitForTxTimeout');
 
+const CONTRACT_ERROR_MAP = ERC20Output.abi.filter((item) => item.type === 'error')
+
 /** 用合约 ABI 解析 revert data，得到可读错误信息；若无法解析则返回原始 message */
 function formatContractError(error: unknown, contractInterface?: ethers.Interface): string {
   const err = error as { code?: string; data?: string; shortMessage?: string; message?: string };
@@ -98,18 +100,23 @@ function formatContractError(error: unknown, contractInterface?: ethers.Interfac
         const args = parsed.args as unknown[];
         const argNames = parsed.fragment.inputs.map((i) => i.name);
         const fmt = (v: unknown) =>
-          typeof v === 'bigint' && v > 1e15 ? ethers.formatEther(v) : String(v);
-        if (parsed.name === 'ERC20InsufficientBalance' && args.length >= 3) {
-          return `ERC20 余额不足：发送方 ${args[0]} 当前余额 ${fmt(args[1])}，需要 ${fmt(args[2])}`;
-        }
-        if (parsed.name === 'ERC20InsufficientAllowance' && args.length >= 3) {
-          return `ERC20 授权不足：spender ${args[0]} 当前额度 ${fmt(args[1])}，需要 ${fmt(args[2])}`;
+          typeof v === 'bigint' && v > 1e15 ? `${ethers.formatEther(v)} ETH` : String(v);
+        const contractError = CONTRACT_ERROR_MAP.find((item) => item.name === parsed.name);
+        if (contractError) {
+          return JSON.stringify({
+            name: contractError.name,
+            ... contractError.inputs.reduce((acc, item, index) => {
+              acc[item.name] = fmt(args[index]);
+              return acc;
+            }, {} as Record<string, string>),
+          }, null, 2);
         }
         const parts = [parsed.name];
         argNames.forEach((name, i) => parts.push(`${name}=${fmt(args[i])}`));
         return parts.join(' · ');
       }
     } catch {
+      return err?.shortMessage ?? err?.message ?? String(error);
       // 解析失败则用下面的默认输出
     }
   }
