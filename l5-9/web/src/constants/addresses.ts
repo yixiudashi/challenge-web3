@@ -1,0 +1,10 @@
+// Permit2 deployed at:  0xD01F3b6e16828628746e0C6Be4258B81572ba549
+// Token deployed at:  0x3e46D1F973D55D11C20A75107Fe5Bc0B048c4b26
+// TokenBank deployed at:  0xfa31cE4E473BA1b852d2969fb715Fb4Ba9396f4b
+// MNFT deployed at:  0x938b0ddB2850c3D9743211000609fbf664a5Ea0C
+// MNFTMarket deployed at:  0x29121D3caf3f7f27598FAF5b807A90850048Eec0
+export const Permit2Address = '0xD01F3b6e16828628746e0C6Be4258B81572ba549' as const
+export const TokenAddress = '0x3e46D1F973D55D11C20A75107Fe5Bc0B048c4b26'
+export const TokenBankAddress = '0xfa31cE4E473BA1b852d2969fb715Fb4Ba9396f4b'
+export const MNFTAddress = '0x938b0ddB2850c3D9743211000609fbf664a5Ea0C'
+export const MNFTMarketAddress = '0x29121D3caf3f7f27598FAF5b807A90850048Eec0'

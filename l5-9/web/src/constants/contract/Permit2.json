@@ -1,0 +1,2144 @@
+{
+  "abi": [
+    {
+      "type": "function",
+      "name": "DOMAIN_SEPARATOR",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "allowance",
+      "inputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "amount",
+          "type": "uint160",
+          "internalType": "uint160"
+        },
+        {
+          "name": "expiration",
+          "type": "uint48",
+          "internalType": "uint48"
+        },
+        {
+          "name": "nonce",
+          "type": "uint48",
+          "internalType": "uint48"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "approve",
+      "inputs": [
+        {
+          "name": "token",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint160",
+          "internalType": "uint160"
+        },
+        {
+          "name": "expiration",
+          "type": "uint48",
+          "internalType": "uint48"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "invalidateNonces",
+      "inputs": [
+        {
+          "name": "token",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "newNonce",
+          "type": "uint48",
+          "internalType": "uint48"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "invalidateUnorderedNonces",
+      "inputs": [
+        {
+          "name": "wordPos",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "mask",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "lockdown",
+      "inputs": [
+        {
+          "name": "approvals",
+          "type": "tuple[]",
+          "internalType": "struct IAllowanceTransfer.TokenSpenderPair[]",
+          "components": [
+            {
+              "name": "token",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "spender",
+              "type": "address",
+              "internalType": "address"
+            }
+          ]
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "nonceBitmap",
+      "inputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "permit",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "permitBatch",
+          "type": "tuple",
+          "internalType": "struct IAllowanceTransfer.PermitBatch",
+          "components": [
+            {
+              "name": "details",
+              "type": "tuple[]",
+              "internalType": "struct IAllowanceTransfer.PermitDetails[]",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint160",
+                  "internalType": "uint160"
+                },
+                {
+                  "name": "expiration",
+                  "type": "uint48",
+                  "internalType": "uint48"
+                },
+                {
+                  "name": "nonce",
+                  "type": "uint48",
+                  "internalType": "uint48"
+                }
+              ]
+            },
+            {
+              "name": "spender",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sigDeadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "permit",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "permitSingle",
+          "type": "tuple",
+          "internalType": "struct IAllowanceTransfer.PermitSingle",
+          "components": [
+            {
+              "name": "details",
+              "type": "tuple",
+              "internalType": "struct IAllowanceTransfer.PermitDetails",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint160",
+                  "internalType": "uint160"
+                },
+                {
+                  "name": "expiration",
+                  "type": "uint48",
+                  "internalType": "uint48"
+                },
+                {
+                  "name": "nonce",
+                  "type": "uint48",
+                  "internalType": "uint48"
+                }
+              ]
+            },
+            {
+              "name": "spender",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sigDeadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "permitTransferFrom",
+      "inputs": [
+        {
+          "name": "permit",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.PermitTransferFrom",
+          "components": [
+            {
+              "name": "permitted",
+              "type": "tuple",
+              "internalType": "struct ISignatureTransfer.TokenPermissions",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "deadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "transferDetails",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.SignatureTransferDetails",
+          "components": [
+            {
+              "name": "to",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "requestedAmount",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "permitTransferFrom",
+      "inputs": [
+        {
+          "name": "permit",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.PermitBatchTransferFrom",
+          "components": [
+            {
+              "name": "permitted",
+              "type": "tuple[]",
+              "internalType": "struct ISignatureTransfer.TokenPermissions[]",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "deadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "transferDetails",
+          "type": "tuple[]",
+          "internalType": "struct ISignatureTransfer.SignatureTransferDetails[]",
+          "components": [
+            {
+              "name": "to",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "requestedAmount",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "permitWitnessTransferFrom",
+      "inputs": [
+        {
+          "name": "permit",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.PermitTransferFrom",
+          "components": [
+            {
+              "name": "permitted",
+              "type": "tuple",
+              "internalType": "struct ISignatureTransfer.TokenPermissions",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "deadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "transferDetails",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.SignatureTransferDetails",
+          "components": [
+            {
+              "name": "to",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "requestedAmount",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "witness",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        },
+        {
+          "name": "witnessTypeString",
+          "type": "string",
+          "internalType": "string"
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "permitWitnessTransferFrom",
+      "inputs": [
+        {
+          "name": "permit",
+          "type": "tuple",
+          "internalType": "struct ISignatureTransfer.PermitBatchTransferFrom",
+          "components": [
+            {
+              "name": "permitted",
+              "type": "tuple[]",
+              "internalType": "struct ISignatureTransfer.TokenPermissions[]",
+              "components": [
+                {
+                  "name": "token",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "deadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "transferDetails",
+          "type": "tuple[]",
+          "internalType": "struct ISignatureTransfer.SignatureTransferDetails[]",
+          "components": [
+            {
+              "name": "to",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "requestedAmount",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "witness",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        },
+        {
+          "name": "witnessTypeString",
+          "type": "string",
+          "internalType": "string"
+        },
+        {
+          "name": "signature",
+          "type": "bytes",
+          "internalType": "bytes"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "transferFrom",
+      "inputs": [
+        {
+          "name": "transferDetails",
+          "type": "tuple[]",
+          "internalType": "struct IAllowanceTransfer.AllowanceTransferDetails[]",
+          "components": [
+            {
+              "name": "from",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "to",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "amount",
+              "type": "uint160",
+              "internalType": "uint160"
+            },
+            {
+              "name": "token",
+              "type": "address",
+              "internalType": "address"
+            }
+          ]
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "transferFrom",
+      "inputs": [
+        {
+          "name": "from",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "to",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint160",
+          "internalType": "uint160"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "event",
+      "name": "Approval",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint160",
+          "indexed": false,
+          "internalType": "uint160"
+        },
+        {
+          "name": "expiration",
+          "type": "uint48",
+          "indexed": false,
+          "internalType": "uint48"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Lockdown",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "NonceInvalidation",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "newNonce",
+          "type": "uint48",
+          "indexed": false,
+          "internalType": "uint48"
+        },
+        {
+          "name": "oldNonce",
+          "type": "uint48",
+          "indexed": false,
+          "internalType": "uint48"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Permit",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "spender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint160",
+          "indexed": false,
+          "internalType": "uint160"
+        },
+        {
+          "name": "expiration",
+          "type": "uint48",
+          "indexed": false,
+          "internalType": "uint48"
+        },
+        {
+          "name": "nonce",
+          "type": "uint48",
+          "indexed": false,
+          "internalType": "uint48"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "UnorderedNonceInvalidation",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "word",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "mask",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "error",
+      "name": "AllowanceExpired",
+      "inputs": [
+        {
+          "name": "deadline",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "ExcessiveInvalidation",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InsufficientAllowance",
+      "inputs": [
+        {
+          "name": "amount",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "InvalidAmount",
+      "inputs": [
+        {
+          "name": "maxAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "InvalidContractSignature",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidNonce",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidSignature",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidSignatureLength",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidSigner",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "LengthMismatch",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "SignatureExpired",
+      "inputs": [
+        {
+          "name": "signatureDeadline",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    }
+  ],
+  "bytecode": {
+    "object": "0x60c03460b7574660a052602081017f8cad95687ba82c2ce50e74f7b754645e5117c3a5bec8151c0726d5857980a86681527f9ac997416e8ff9d2ff6bebeb7149f65cdae5e32e2b90440b566bb3044041d36a60408301524660608301523060808301526080825260a082019180831060018060401b0384111760a357826040525190206080526123dc90816100bc823960805181611816015260a051816117f00152f35b634e487b7160e01b5f52604160045260245ffd5b5f80fdfe60806040526004361015610011575f80fd5b5f3560e01c80630d58b1db1461135c578063137c29fe146111595780632a2d80d114610eb75780632b67b57014610c9e57806330f28b7a14610b795780633644e51514610b3957806336c7851614610ac85780633ff9dcb114610a455780634fe02b44146109d757806365d9723c1461080b57806387517c45146106af578063927da105146105eb578063cc53287f146104cc578063edd9444b146103595763fe8ec1a7146100be575f80fd5b346103555760c07ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff81116103555761010d903690600401611700565b60243567ffffffffffffffff81116103555761012d9036906004016116cf565b909161013761159b565b9060843567ffffffffffffffff811161035557610158903690600401611676565b92909360a43567ffffffffffffffff81116103555761017b903690600401611676565b95909461027a6040519261019060a0856114f1565b606b8452602083818601927f5065726d697442617463685769746e6573735472616e7366657246726f6d285484527f6f6b656e5065726d697373696f6e735b5d207065726d69747465642c6164647260408801527f657373207370656e6465722c75696e74323536206e6f6e63652c75696e74323560608801527f3620646561646c696e652c0000000000000000000000000000000000000000006080880152604051958694848601985180918a5e8501918483015f81523701015f8152037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020958351519661028b88611b26565b975f5b81811061032d57505061032b976040516102dc816102b0602082018095611b75565b037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020602086810151604080890151815193840195865290830193909352336060830152608082015260a081019190915260643560c08201526103228160e081016102b0565b519020936120dc565b005b8061034461033e6001938a516117ac565b5161226f565b61034e828d6117ac565b520161028e565b5f80fd5b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff8111610355576103a8903690600401611700565b60243567ffffffffffffffff8111610355576103c89036906004016116cf565b6103d392919261159b565b9160643567ffffffffffffffff8111610355576103f4903690600401611676565b9390928251519561040487611b26565b5f5b8881106104aa575061032b9750604051610428816102b0602082018095611b75565b519020602085015160408601516040519160208301937ffcf35f5ac6a2c28868dc44c302166470266239195f02b0ee408334829333b76685526040840152336060840152608083015260a082015261032260c0828003017fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b806104bb61033e60019389516117ac565b6104c582856117ac565b5201610406565b346103555760207ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff81116103555761051b9036906004016116cf565b905f5b82811061052757005b8061053d61053860019386866118aa565b6118ba565b73ffffffffffffffffffffffffffffffffffffffff61056860206105628589896118aa565b016118ba565b335f528460205260405f208284165f5260205260405f208282165f5260205260405f207fffffffffffffffffffffffff0000000000000000000000000000000000000000815416905581604051931683521660208201527f89b1add15eff56b3dfe299ad94e01f2b52fbcb80ae1a3baea6ae8c04cb2b98a460403392a20161051e565b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610622611555565b61062a611578565b73ffffffffffffffffffffffffffffffffffffffff61064761159b565b92165f90815260016020908152604080832073ffffffffffffffffffffffffffffffffffffffff94851684528252808320948416835293815290839020548351928116835265ffffffffffff60a082901c169183019190915260d01c91810191909152606090f35b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576106e6611555565b6106ee611578565b6106f661159b565b9060643565ffffffffffff8116918282036103555773ffffffffffffffffffffffffffffffffffffffff928392335f52600160205260405f208488165f5260205260405f208484165f5260205260405f209082155f14610806575065ffffffffffff42165b7fffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffff79ffffffffffff000000000000000000000000000000000000000083549260a01b1691161781558386167fffffffffffffffffffffffff000000000000000000000000000000000000000082541617905582604051951685526020850152169216907fda9fa7c1b00402c17d0161b249b1ab8bbec047c5a52207b9c112deffd817036b60403392a4005b61075b565b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610842611555565b61084a611578565b6044359065ffffffffffff82169182810361035557335f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff85165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff83165f5260205260405f205460d01c91828411156109af5761ffff65ffffffffffff84840316116109875773ffffffffffffffffffffffffffffffffffffffff928392335f52600160205260405f208488165f5260205260405f208484165f5260205260405f209079ffffffffffffffffffffffffffffffffffffffffffffffffffff7fffffffffffff000000000000000000000000000000000000000000000000000083549260d01b1691161790556040519485526020850152169216907f55eb90d810e1700b35a8e7e25395ff7f2b2259abd7415ca2284dfb1c246418f360403392a4005b7f24d35a26000000000000000000000000000000000000000000000000000000005f5260045ffd5b7f756688fe000000000000000000000000000000000000000000000000000000005f5260045ffd5b346103555760407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555773ffffffffffffffffffffffffffffffffffffffff610a23611555565b165f525f60205260405f206024355f52602052602060405f2054604051908152f35b346103555760407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557600435602435335f525f60205260405f20825f5260205260405f2081815417905560405191825260208201527f3704902f963766a4e561bbaab6e6cdc1b1dd12f6e9e99648da8843b3f46b918d60403392a2005b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610aff611555565b610b07611578565b610b0f61159b565b6064359173ffffffffffffffffffffffffffffffffffffffff831683036103555761032b936118db565b34610355575f7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576020610b716117ed565b604051908152f35b34610355576101007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610bb23661161f565b60407fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7c36011261035557610be4611532565b9060e4359167ffffffffffffffff831161035557610c0961032b933690600401611676565b929091610c16825161226f565b602083015160408401516040519160208301937f939c21a48a8dbe3a9a2404a1d46691e4d39f6583d6ec6b35714604c986d8010685526040840152336060840152608083015260a0820152610c9560c0828003017fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b51902091611a77565b34610355576101007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610cd6611555565b7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc36019060c0821261035557608060405192610d11846114d5565b1261035557604051610d228161148c565b60243573ffffffffffffffffffffffffffffffffffffffff8116810361035557815260443573ffffffffffffffffffffffffffffffffffffffff8116810361035557602082015260643565ffffffffffff8116810361035557604082015260843565ffffffffffff81168103610355576060820152825260a4359073ffffffffffffffffffffffffffffffffffffffff82168203610355576020830191825260c4356040840181815260e43567ffffffffffffffff811161035557610deb903690600401611676565b919092804211610e8c57508373ffffffffffffffffffffffffffffffffffffffff938793610e7c610e8294610e2361032b9b51612313565b90888b511690516040519160208301937ff3841cd1ff0085026a6327b620b67997ce40f282c88a8e905a7a5626e310f3d0855260408401526060830152608082015260808152610e7460a0826114f1565b519020611ba2565b91611c06565b5192511691611f32565b7fcd21db4f000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610eee611555565b60243567ffffffffffffffff81116103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc82360301126103555760405190610f39826114d5565b806004013567ffffffffffffffff811161035557810136602382011215610355576004810135610f68816116a4565b91610f7660405193846114f1565b818352602060048185019360071b830101019036821161035557602401915b8183106110f75750505082526044610faf602483016115be565b916020840192835201356040830181815260443567ffffffffffffffff811161035557610fe0903690600401611676565b919092804211610e8c575090859291855151610ffb81611b26565b905f5b8181106110c257505091610e7c611091949273ffffffffffffffffffffffffffffffffffffffff97969460405161103d816102b0602082018095611b75565b519020908888511690516040519160208301937faf1b0d30d2cab0380e68f0689007e3254993c596f2fdd0aaa7f4d04f79440863855260408401526060830152608082015260808152610e7460a0826114f1565b511690805151915f5b8381106110a357005b806110bc83876110b660019588516117ac565b51611f32565b0161109a565b6001919293949596506110df6110d9828b516117ac565b51612313565b6110e982866117ac565b520190889594939291610ffe565b6080833603126103555760206080916040516111128161148c565b61111b866115be565b81526111288387016115be565b83820152611138604087016116bc565b6040820152611149606087016116bc565b6060820152815201920191610f95565b34610355576101407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576111923661161f565b60407fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7c360112610355576111c4611532565b906101043567ffffffffffffffff8111610355576111e6903690600401611676565b9091610124359367ffffffffffffffff85116103555761120d61032b953690600401611676565b94909361130c6040519261122260a0856114f1565b60648452602083818601927f5065726d69745769746e6573735472616e7366657246726f6d28546f6b656e5084527f65726d697373696f6e73207065726d69747465642c616464726573732073706560408801527f6e6465722c75696e74323536206e6f6e63652c75696e7432353620646561646c60608801527f696e652c000000000000000000000000000000000000000000000000000000006080880152604051958694848601985180918a5e8501918483015f81523701015f8152037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020611319835161226f565b602084810151604080870151815193840195865290830193909352336060830152608082015260a081019190915260e43560c0820152610c958160e081016102b0565b346103555760207ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff811161035557366023820112156103555780600401359067ffffffffffffffff8211610355573660248360071b83010111610355575f5b8281101561032b578060071b82019060807fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc83360301126103555761148660019260405161141b8161148c565b611427602483016115be565b80825273ffffffffffffffffffffffffffffffffffffffff8080806060611450604489016115be565b96876020820152611475608461146860648c016115be565b9a8b6040850152016115be565b9182910152169516931691166118db565b016113ce565b6080810190811067ffffffffffffffff8211176114a857604052565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52604160045260245ffd5b6060810190811067ffffffffffffffff8211176114a857604052565b90601f7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0910116810190811067ffffffffffffffff8211176114a857604052565b60c4359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6004359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6024359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6044359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b9190826040910312610355576040516040810181811067ffffffffffffffff8211176114a8576040526020808294611616816115be565b84520135910152565b9060807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc83011261035557604051611656816114d5565b611662819360046115df565b815260443560208201526040606435910152565b9181601f840112156103555782359167ffffffffffffffff8311610355576020838186019501011161035557565b67ffffffffffffffff81116114a85760051b60200190565b359065ffffffffffff8216820361035557565b9181601f840112156103555782359167ffffffffffffffff8311610355576020808501948460061b01011161035557565b919091606081840312610355576040519061171a826114d5565b8193813567ffffffffffffffff811161035557820181601f82011215610355578035611745816116a4565b9261175360405194856114f1565b81845260208085019260061b8401019281841161035557602001915b838310611792575050505060409182918452602081013560208501520135910152565b60206040916117a184866115df565b81520192019161176f565b80518210156117c05760209160051b010190565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52603260045260245ffd5b467f000000000000000000000000000000000000000000000000000000000000000003611838577f000000000000000000000000000000000000000000000000000000000000000090565b60405160208101907f8cad95687ba82c2ce50e74f7b754645e5117c3a5bec8151c0726d5857980a86682527f9ac997416e8ff9d2ff6bebeb7149f65cdae5e32e2b90440b566bb3044041d36a6040820152466060820152306080820152608081526118a460a0826114f1565b51902090565b91908110156117c05760061b0190565b3573ffffffffffffffffffffffffffffffffffffffff811681036103555790565b9392919373ffffffffffffffffffffffffffffffffffffffff81165f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff84165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff33165f5260205260405f2094855465ffffffffffff8160a01c16804211611a4c575073ffffffffffffffffffffffffffffffffffffffff169573ffffffffffffffffffffffffffffffffffffffff87036119b3575b506119b194955073ffffffffffffffffffffffffffffffffffffffff80911693166121ba565b565b8673ffffffffffffffffffffffffffffffffffffffff8316115f146119fe57867ff96fb071000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b805473ffffffffffffffffffffffffffffffffffffffff9783900388167fffffffffffffffffffffffff0000000000000000000000000000000000000000909116179055939485949061198b565b7fd81b2f2e000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b9192909360a435936040840151804211610e8c5750602084510151808611611afb57508392611acd92610e7c8893611ac8602073ffffffffffffffffffffffffffffffffffffffff990151866122ce565b611ba2565b515116916084359073ffffffffffffffffffffffffffffffffffffffff82168203610355576119b1936121ba565b7f3728b83d000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b90611b30826116a4565b611b3d60405191826114f1565b8281527fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0611b6b82946116a4565b0190602036910137565b80516020909101905f5b818110611b8c5750505090565b8251845260209384019390920191600101611b7f565b611baa6117ed565b906040519060208201927f1901000000000000000000000000000000000000000000000000000000000000845260228301526042820152604281526118a46062826114f1565b9190826040910312610355576020823592013590565b833b611da15760418203611cf557611c2082820182611bf0565b939092604010156117c0576020935f9360ff6040608095013560f81c5b60405194855216868401526040830152606082015282805260015afa15611cea5773ffffffffffffffffffffffffffffffffffffffff5f5116908115611cc25773ffffffffffffffffffffffffffffffffffffffff1603611c9a57565b7f815e1d64000000000000000000000000000000000000000000000000000000005f5260045ffd5b7f8baa579f000000000000000000000000000000000000000000000000000000005f5260045ffd5b6040513d5f823e3d90fd5b60408203611d7957611d0991810190611bf0565b91601b7f7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff84169360ff1c019060ff8211611d4c576020935f9360ff608094611c3d565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601160045260245ffd5b7f4be6321b000000000000000000000000000000000000000000000000000000005f5260045ffd5b92819373ffffffffffffffffffffffffffffffffffffffff60646020957fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0601f604051998a98899788957f1626ba7e000000000000000000000000000000000000000000000000000000008752600487015260406024870152816044870152868601375f85828601015201168101030192165afa908115611cea575f91611eb7575b507fffffffff000000000000000000000000000000000000000000000000000000007f1626ba7e00000000000000000000000000000000000000000000000000000000911603611e8f57565b7fb0669cbc000000000000000000000000000000000000000000000000000000005f5260045ffd5b90506020813d602011611f2a575b81611ed2602093836114f1565b8101031261035557517fffffffff0000000000000000000000000000000000000000000000000000000081168103610355577fffffffff00000000000000000000000000000000000000000000000000000000611e43565b3d9150611ec5565b9165ffffffffffff60608401511673ffffffffffffffffffffffffffffffffffffffff8451169273ffffffffffffffffffffffffffffffffffffffff65ffffffffffff60408260208901511697015116911692835f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff86165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff82165f5260205260405f2083815460d01c036109af577fc6a377bfc4eb120024a8ac08eef205be16b817020812c73223e81d1bdb9708ec9373ffffffffffffffffffffffffffffffffffffffff936120b592816120ba578979ffffffffffff000000000000000000000000000000000000000065ffffffffffff42165b60a01b167fffffffffffff00000000000000000000000000000000000000000000000000006001860160d01b161717905560405194859416988491604091949365ffffffffffff809273ffffffffffffffffffffffffffffffffffffffff606087019816865216602085015216910152565b0390a4565b8979ffffffffffff000000000000000000000000000000000000000083612043565b91959093825151956040840151804211610e8c57508787036121925761210f92610e7c8693611ac86020880151866122ce565b5f5b84811061212057505050505050565b61212b8183516117ac565b5160206121398389886118aa565b01356020820151808211611afb575090816001939261215b575b505001612111565b73ffffffffffffffffffffffffffffffffffffffff61218b92511686612185610538868d8c6118aa565b916121ba565b5f80612153565b7fff633a38000000000000000000000000000000000000000000000000000000005f5260045ffd5b905f6064926020958295604051947f23b872dd0000000000000000000000000000000000000000000000000000000086526004860152602485015260448401525af13d15601f3d1160015f51141617161561221157565b60646040517f08c379a000000000000000000000000000000000000000000000000000000000815260206004820152601460248201527f5452414e534645525f46524f4d5f4641494c45440000000000000000000000006044820152fd5b6040516020808201927f618358ac3db8dc274f0cd8829da7e234bd48cd73c4a740aede1adec9846d06a1845273ffffffffffffffffffffffffffffffffffffffff815116604084015201516060820152606081526118a46080826114f1565b9073ffffffffffffffffffffffffffffffffffffffff600160ff83161b92165f525f60205260405f209060081c5f5260205260405f208181541880915516156109af57565b60405165ffffffffffff606060208301937f65626cad6cb96493bf6f5ebea28756c966f023ab9e8a83a7101849d5573b3678855273ffffffffffffffffffffffffffffffffffffffff815116604085015273ffffffffffffffffffffffffffffffffffffffff6020820151168285015282604082015116608085015201511660a082015260a081526118a460c0826114f156fea2646970667358221220ee6739748945b7c9ffc610f3881be08871e662cb4786c5f754f46455904c885764736f6c63430008210033",
+    "sourceMap": "386:152:52:-:0;;;;919:13:51;900:32;;1632:60;;;789:80;386:152:52;;717:20:51;386:152:52;;;;919:13:51;386:152:52;;;;1686:4:51;386:152:52;;;;;1632:60:51;;900:32;386:152:52;;;;;;;;;;;;;;;;;;;;1622:71:51;;386:152:52;942:74:51;386:152:52;;;;;;;;;;;;900:32:51;386:152:52;;;;;;;;;;-1:-1:-1;386:152:52;;;;;-1:-1:-1;386:152:52;;;;",
+    "linkReferences": {}
+  },
+  "deployedBytecode": {
+    "object": "0x60806040526004361015610011575f80fd5b5f3560e01c80630d58b1db1461135c578063137c29fe146111595780632a2d80d114610eb75780632b67b57014610c9e57806330f28b7a14610b795780633644e51514610b3957806336c7851614610ac85780633ff9dcb114610a455780634fe02b44146109d757806365d9723c1461080b57806387517c45146106af578063927da105146105eb578063cc53287f146104cc578063edd9444b146103595763fe8ec1a7146100be575f80fd5b346103555760c07ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff81116103555761010d903690600401611700565b60243567ffffffffffffffff81116103555761012d9036906004016116cf565b909161013761159b565b9060843567ffffffffffffffff811161035557610158903690600401611676565b92909360a43567ffffffffffffffff81116103555761017b903690600401611676565b95909461027a6040519261019060a0856114f1565b606b8452602083818601927f5065726d697442617463685769746e6573735472616e7366657246726f6d285484527f6f6b656e5065726d697373696f6e735b5d207065726d69747465642c6164647260408801527f657373207370656e6465722c75696e74323536206e6f6e63652c75696e74323560608801527f3620646561646c696e652c0000000000000000000000000000000000000000006080880152604051958694848601985180918a5e8501918483015f81523701015f8152037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020958351519661028b88611b26565b975f5b81811061032d57505061032b976040516102dc816102b0602082018095611b75565b037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020602086810151604080890151815193840195865290830193909352336060830152608082015260a081019190915260643560c08201526103228160e081016102b0565b519020936120dc565b005b8061034461033e6001938a516117ac565b5161226f565b61034e828d6117ac565b520161028e565b5f80fd5b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff8111610355576103a8903690600401611700565b60243567ffffffffffffffff8111610355576103c89036906004016116cf565b6103d392919261159b565b9160643567ffffffffffffffff8111610355576103f4903690600401611676565b9390928251519561040487611b26565b5f5b8881106104aa575061032b9750604051610428816102b0602082018095611b75565b519020602085015160408601516040519160208301937ffcf35f5ac6a2c28868dc44c302166470266239195f02b0ee408334829333b76685526040840152336060840152608083015260a082015261032260c0828003017fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b806104bb61033e60019389516117ac565b6104c582856117ac565b5201610406565b346103555760207ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff81116103555761051b9036906004016116cf565b905f5b82811061052757005b8061053d61053860019386866118aa565b6118ba565b73ffffffffffffffffffffffffffffffffffffffff61056860206105628589896118aa565b016118ba565b335f528460205260405f208284165f5260205260405f208282165f5260205260405f207fffffffffffffffffffffffff0000000000000000000000000000000000000000815416905581604051931683521660208201527f89b1add15eff56b3dfe299ad94e01f2b52fbcb80ae1a3baea6ae8c04cb2b98a460403392a20161051e565b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610622611555565b61062a611578565b73ffffffffffffffffffffffffffffffffffffffff61064761159b565b92165f90815260016020908152604080832073ffffffffffffffffffffffffffffffffffffffff94851684528252808320948416835293815290839020548351928116835265ffffffffffff60a082901c169183019190915260d01c91810191909152606090f35b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576106e6611555565b6106ee611578565b6106f661159b565b9060643565ffffffffffff8116918282036103555773ffffffffffffffffffffffffffffffffffffffff928392335f52600160205260405f208488165f5260205260405f208484165f5260205260405f209082155f14610806575065ffffffffffff42165b7fffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffff79ffffffffffff000000000000000000000000000000000000000083549260a01b1691161781558386167fffffffffffffffffffffffff000000000000000000000000000000000000000082541617905582604051951685526020850152169216907fda9fa7c1b00402c17d0161b249b1ab8bbec047c5a52207b9c112deffd817036b60403392a4005b61075b565b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610842611555565b61084a611578565b6044359065ffffffffffff82169182810361035557335f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff85165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff83165f5260205260405f205460d01c91828411156109af5761ffff65ffffffffffff84840316116109875773ffffffffffffffffffffffffffffffffffffffff928392335f52600160205260405f208488165f5260205260405f208484165f5260205260405f209079ffffffffffffffffffffffffffffffffffffffffffffffffffff7fffffffffffff000000000000000000000000000000000000000000000000000083549260d01b1691161790556040519485526020850152169216907f55eb90d810e1700b35a8e7e25395ff7f2b2259abd7415ca2284dfb1c246418f360403392a4005b7f24d35a26000000000000000000000000000000000000000000000000000000005f5260045ffd5b7f756688fe000000000000000000000000000000000000000000000000000000005f5260045ffd5b346103555760407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555773ffffffffffffffffffffffffffffffffffffffff610a23611555565b165f525f60205260405f206024355f52602052602060405f2054604051908152f35b346103555760407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557600435602435335f525f60205260405f20825f5260205260405f2081815417905560405191825260208201527f3704902f963766a4e561bbaab6e6cdc1b1dd12f6e9e99648da8843b3f46b918d60403392a2005b346103555760807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610aff611555565b610b07611578565b610b0f61159b565b6064359173ffffffffffffffffffffffffffffffffffffffff831683036103555761032b936118db565b34610355575f7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576020610b716117ed565b604051908152f35b34610355576101007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610bb23661161f565b60407fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7c36011261035557610be4611532565b9060e4359167ffffffffffffffff831161035557610c0961032b933690600401611676565b929091610c16825161226f565b602083015160408401516040519160208301937f939c21a48a8dbe3a9a2404a1d46691e4d39f6583d6ec6b35714604c986d8010685526040840152336060840152608083015260a0820152610c9560c0828003017fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b51902091611a77565b34610355576101007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610cd6611555565b7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc36019060c0821261035557608060405192610d11846114d5565b1261035557604051610d228161148c565b60243573ffffffffffffffffffffffffffffffffffffffff8116810361035557815260443573ffffffffffffffffffffffffffffffffffffffff8116810361035557602082015260643565ffffffffffff8116810361035557604082015260843565ffffffffffff81168103610355576060820152825260a4359073ffffffffffffffffffffffffffffffffffffffff82168203610355576020830191825260c4356040840181815260e43567ffffffffffffffff811161035557610deb903690600401611676565b919092804211610e8c57508373ffffffffffffffffffffffffffffffffffffffff938793610e7c610e8294610e2361032b9b51612313565b90888b511690516040519160208301937ff3841cd1ff0085026a6327b620b67997ce40f282c88a8e905a7a5626e310f3d0855260408401526060830152608082015260808152610e7460a0826114f1565b519020611ba2565b91611c06565b5192511691611f32565b7fcd21db4f000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b346103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc36011261035557610eee611555565b60243567ffffffffffffffff81116103555760607ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc82360301126103555760405190610f39826114d5565b806004013567ffffffffffffffff811161035557810136602382011215610355576004810135610f68816116a4565b91610f7660405193846114f1565b818352602060048185019360071b830101019036821161035557602401915b8183106110f75750505082526044610faf602483016115be565b916020840192835201356040830181815260443567ffffffffffffffff811161035557610fe0903690600401611676565b919092804211610e8c575090859291855151610ffb81611b26565b905f5b8181106110c257505091610e7c611091949273ffffffffffffffffffffffffffffffffffffffff97969460405161103d816102b0602082018095611b75565b519020908888511690516040519160208301937faf1b0d30d2cab0380e68f0689007e3254993c596f2fdd0aaa7f4d04f79440863855260408401526060830152608082015260808152610e7460a0826114f1565b511690805151915f5b8381106110a357005b806110bc83876110b660019588516117ac565b51611f32565b0161109a565b6001919293949596506110df6110d9828b516117ac565b51612313565b6110e982866117ac565b520190889594939291610ffe565b6080833603126103555760206080916040516111128161148c565b61111b866115be565b81526111288387016115be565b83820152611138604087016116bc565b6040820152611149606087016116bc565b6060820152815201920191610f95565b34610355576101407ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc360112610355576111923661161f565b60407fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7c360112610355576111c4611532565b906101043567ffffffffffffffff8111610355576111e6903690600401611676565b9091610124359367ffffffffffffffff85116103555761120d61032b953690600401611676565b94909361130c6040519261122260a0856114f1565b60648452602083818601927f5065726d69745769746e6573735472616e7366657246726f6d28546f6b656e5084527f65726d697373696f6e73207065726d69747465642c616464726573732073706560408801527f6e6465722c75696e74323536206e6f6e63652c75696e7432353620646561646c60608801527f696e652c000000000000000000000000000000000000000000000000000000006080880152604051958694848601985180918a5e8501918483015f81523701015f8152037fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe081018352826114f1565b519020611319835161226f565b602084810151604080870151815193840195865290830193909352336060830152608082015260a081019190915260e43560c0820152610c958160e081016102b0565b346103555760207ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc3601126103555760043567ffffffffffffffff811161035557366023820112156103555780600401359067ffffffffffffffff8211610355573660248360071b83010111610355575f5b8281101561032b578060071b82019060807fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc83360301126103555761148660019260405161141b8161148c565b611427602483016115be565b80825273ffffffffffffffffffffffffffffffffffffffff8080806060611450604489016115be565b96876020820152611475608461146860648c016115be565b9a8b6040850152016115be565b9182910152169516931691166118db565b016113ce565b6080810190811067ffffffffffffffff8211176114a857604052565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52604160045260245ffd5b6060810190811067ffffffffffffffff8211176114a857604052565b90601f7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0910116810190811067ffffffffffffffff8211176114a857604052565b60c4359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6004359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6024359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b6044359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b359073ffffffffffffffffffffffffffffffffffffffff8216820361035557565b9190826040910312610355576040516040810181811067ffffffffffffffff8211176114a8576040526020808294611616816115be565b84520135910152565b9060807ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc83011261035557604051611656816114d5565b611662819360046115df565b815260443560208201526040606435910152565b9181601f840112156103555782359167ffffffffffffffff8311610355576020838186019501011161035557565b67ffffffffffffffff81116114a85760051b60200190565b359065ffffffffffff8216820361035557565b9181601f840112156103555782359167ffffffffffffffff8311610355576020808501948460061b01011161035557565b919091606081840312610355576040519061171a826114d5565b8193813567ffffffffffffffff811161035557820181601f82011215610355578035611745816116a4565b9261175360405194856114f1565b81845260208085019260061b8401019281841161035557602001915b838310611792575050505060409182918452602081013560208501520135910152565b60206040916117a184866115df565b81520192019161176f565b80518210156117c05760209160051b010190565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52603260045260245ffd5b467f000000000000000000000000000000000000000000000000000000000000000003611838577f000000000000000000000000000000000000000000000000000000000000000090565b60405160208101907f8cad95687ba82c2ce50e74f7b754645e5117c3a5bec8151c0726d5857980a86682527f9ac997416e8ff9d2ff6bebeb7149f65cdae5e32e2b90440b566bb3044041d36a6040820152466060820152306080820152608081526118a460a0826114f1565b51902090565b91908110156117c05760061b0190565b3573ffffffffffffffffffffffffffffffffffffffff811681036103555790565b9392919373ffffffffffffffffffffffffffffffffffffffff81165f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff84165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff33165f5260205260405f2094855465ffffffffffff8160a01c16804211611a4c575073ffffffffffffffffffffffffffffffffffffffff169573ffffffffffffffffffffffffffffffffffffffff87036119b3575b506119b194955073ffffffffffffffffffffffffffffffffffffffff80911693166121ba565b565b8673ffffffffffffffffffffffffffffffffffffffff8316115f146119fe57867ff96fb071000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b805473ffffffffffffffffffffffffffffffffffffffff9783900388167fffffffffffffffffffffffff0000000000000000000000000000000000000000909116179055939485949061198b565b7fd81b2f2e000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b9192909360a435936040840151804211610e8c5750602084510151808611611afb57508392611acd92610e7c8893611ac8602073ffffffffffffffffffffffffffffffffffffffff990151866122ce565b611ba2565b515116916084359073ffffffffffffffffffffffffffffffffffffffff82168203610355576119b1936121ba565b7f3728b83d000000000000000000000000000000000000000000000000000000005f5260045260245ffd5b90611b30826116a4565b611b3d60405191826114f1565b8281527fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0611b6b82946116a4565b0190602036910137565b80516020909101905f5b818110611b8c5750505090565b8251845260209384019390920191600101611b7f565b611baa6117ed565b906040519060208201927f1901000000000000000000000000000000000000000000000000000000000000845260228301526042820152604281526118a46062826114f1565b9190826040910312610355576020823592013590565b833b611da15760418203611cf557611c2082820182611bf0565b939092604010156117c0576020935f9360ff6040608095013560f81c5b60405194855216868401526040830152606082015282805260015afa15611cea5773ffffffffffffffffffffffffffffffffffffffff5f5116908115611cc25773ffffffffffffffffffffffffffffffffffffffff1603611c9a57565b7f815e1d64000000000000000000000000000000000000000000000000000000005f5260045ffd5b7f8baa579f000000000000000000000000000000000000000000000000000000005f5260045ffd5b6040513d5f823e3d90fd5b60408203611d7957611d0991810190611bf0565b91601b7f7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff84169360ff1c019060ff8211611d4c576020935f9360ff608094611c3d565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601160045260245ffd5b7f4be6321b000000000000000000000000000000000000000000000000000000005f5260045ffd5b92819373ffffffffffffffffffffffffffffffffffffffff60646020957fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe0601f604051998a98899788957f1626ba7e000000000000000000000000000000000000000000000000000000008752600487015260406024870152816044870152868601375f85828601015201168101030192165afa908115611cea575f91611eb7575b507fffffffff000000000000000000000000000000000000000000000000000000007f1626ba7e00000000000000000000000000000000000000000000000000000000911603611e8f57565b7fb0669cbc000000000000000000000000000000000000000000000000000000005f5260045ffd5b90506020813d602011611f2a575b81611ed2602093836114f1565b8101031261035557517fffffffff0000000000000000000000000000000000000000000000000000000081168103610355577fffffffff00000000000000000000000000000000000000000000000000000000611e43565b3d9150611ec5565b9165ffffffffffff60608401511673ffffffffffffffffffffffffffffffffffffffff8451169273ffffffffffffffffffffffffffffffffffffffff65ffffffffffff60408260208901511697015116911692835f52600160205260405f2073ffffffffffffffffffffffffffffffffffffffff86165f5260205260405f2073ffffffffffffffffffffffffffffffffffffffff82165f5260205260405f2083815460d01c036109af577fc6a377bfc4eb120024a8ac08eef205be16b817020812c73223e81d1bdb9708ec9373ffffffffffffffffffffffffffffffffffffffff936120b592816120ba578979ffffffffffff000000000000000000000000000000000000000065ffffffffffff42165b60a01b167fffffffffffff00000000000000000000000000000000000000000000000000006001860160d01b161717905560405194859416988491604091949365ffffffffffff809273ffffffffffffffffffffffffffffffffffffffff606087019816865216602085015216910152565b0390a4565b8979ffffffffffff000000000000000000000000000000000000000083612043565b91959093825151956040840151804211610e8c57508787036121925761210f92610e7c8693611ac86020880151866122ce565b5f5b84811061212057505050505050565b61212b8183516117ac565b5160206121398389886118aa565b01356020820151808211611afb575090816001939261215b575b505001612111565b73ffffffffffffffffffffffffffffffffffffffff61218b92511686612185610538868d8c6118aa565b916121ba565b5f80612153565b7fff633a38000000000000000000000000000000000000000000000000000000005f5260045ffd5b905f6064926020958295604051947f23b872dd0000000000000000000000000000000000000000000000000000000086526004860152602485015260448401525af13d15601f3d1160015f51141617161561221157565b60646040517f08c379a000000000000000000000000000000000000000000000000000000000815260206004820152601460248201527f5452414e534645525f46524f4d5f4641494c45440000000000000000000000006044820152fd5b6040516020808201927f618358ac3db8dc274f0cd8829da7e234bd48cd73c4a740aede1adec9846d06a1845273ffffffffffffffffffffffffffffffffffffffff815116604084015201516060820152606081526118a46080826114f1565b9073ffffffffffffffffffffffffffffffffffffffff600160ff83161b92165f525f60205260405f209060081c5f5260205260405f208181541880915516156109af57565b60405165ffffffffffff606060208301937f65626cad6cb96493bf6f5ebea28756c966f023ab9e8a83a7101849d5573b3678855273ffffffffffffffffffffffffffffffffffffffff815116604085015273ffffffffffffffffffffffffffffffffffffffff6020820151168285015282604082015116608085015201511660a082015260a081526118a460c0826114f156fea2646970667358221220ee6739748945b7c9ffc610f3881be08871e662cb4786c5f754f46455904c885764736f6c63430008210033",
+    "sourceMap": "386:152:52:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;:::i;:::-;;;;;:::i;:::-;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;:::i;:::-;;;;4678:86:61;386:152:52;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;4678:86:61;;;;;;386:152:52;;1621:102:61;;;;;;;;;;386:152:52;1621:102:61;;;;;386:152:52;1621:102:61;;4678:86;386:152:52;4678:86:61;;;;;;:::i;:::-;386:152:52;4668:97:61;;4799:16;;;386:152:52;4873:27:61;;;;:::i;:::-;4916:13;386:152:52;4931:16:61;;;;;;386:152:52;;3582:9:54;386:152:52;;;5152:39:61;;661:173;386:152:52;5152:39:61;;661:173;;;:::i;:::-;5152:39;386:152:52;5152:39:61;;;;;;:::i;:::-;386:152:52;5142:50:61;;386:152:52;5238:12:61;;;386:152:52;;5268:15:61;;;386:152:52;;;5088:234:61;;;386:152:52;;;1621:102:61;;;386:152:52;;;;5210:10:61;1621:102;;;386:152:52;1621:102:61;;;386:152:52;1621:102:61;;;386:152:52;;;;;;1621:102:61;;;386:152:52;5088:234:61;386:152:52;1621:102:61;;;5088:234;1621:102;5088:234;386:152:52;5065:267:61;;3582:9:54;;:::i;:::-;386:152:52;4949:3:61;5017:16;4995:42;5017:19;386:152:52;5017:16:61;;;:19;:::i;:::-;;4995:42;:::i;:::-;4968:69;;;;:::i;:::-;386:152:52;;4916:13:61;;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;:::i;:::-;;;;;;:::i;:::-;;;;;;;;;;;;;;;;:::i;:::-;3353:16:61;;;;;386:152:52;3427:27:61;;;;:::i;:::-;386:152:52;3485:16:61;;;;;;386:152:52;3110:9:54;386:152:52;;;;3734:39:61;;661:173;386:152:52;3734:39:61;;661:173;;;:::i;3734:39::-;386:152:52;3724:50:61;;386:152:52;3820:12:61;;386:152:52;;3850:15:61;;386:152:52;;;3642:237:61;386:152:52;3642:237:61;;;1254:173;386:152:52;;;1018:166:61;;386:152:52;3792:10:61;1018:166;;;386:152:52;;1018:166:61;;386:152:52;1018:166:61;;;386:152:52;3642:237:61;1018:166;3642:237;;;;3734:39;3642:237;;;;;;:::i;3503:3::-;3571:16;3549:42;3571:19;386:152:52;3571:16:61;;;:19;:::i;3549:42::-;3522:69;;;;:::i;:::-;386:152:52;;3470:13:61;;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;4515:13:50;386:152:52;4530:10:50;;;;;;386:152:52;4542:3:50;4581:12;:18;:12;386:152:52;4581:12:50;;;;:::i;:::-;:18;:::i;:::-;386:152:52;4635:20:50;386:152:52;4635:12:50;;;;;:::i;:::-;:20;;:::i;:::-;4352:10;386:152:52;;;;;;;;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;;;;;;;;;;;;;;;;4740:31:50;386:152:52;4352:10:50;4740:31;;386:152:52;4515:13:50;;386:152:52;;;;;;;;;;;;;:::i;:::-;;;:::i;:::-;;;;:::i;:::-;;;;;;;1094:92:50;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;:::i;:::-;;;:::i;:::-;;;;;;;;;;;;;;1379:10:50;;;;386:152:52;;1369:9:50;386:152:52;;;;;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;1510:54:60;:15;;:54;386:152:52;;;1535:15:60;386:152:52;1535:15:60;386:152:52;1510:54:60;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;1379:10:50;1484:56;386:152:52;1379:10:50;1484:56;;386:152:52;1510:54:60;;;386:152:52;;;;;;;;;;;;;:::i;:::-;;;:::i;:::-;;;;;;;;;;;;;4969:10:50;386:152:52;;4959:9:50;386:152:52;;;;;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;5017:20:50;;;;;5013:47;;386:152:52;;;;;;5229:24:50;5225:60;;386:152:52;4969:10:50;;;;386:152:52;;4959:9:50;386:152:52;;;;;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;;4969:10:50;5375:65;386:152:52;4969:10:50;5375:65;;386:152:52;5225:60:50;5262:23;386:152:52;5262:23:50;386:152:52;;5262:23:50;5013:47;5046:14;386:152:52;5046:14:50;386:152:52;;5046:14:50;386:152:52;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;5274:10:54;386:152:52;;;;;;;;;;;;;;;;;;;5262:40:54;386:152:52;;;;;;;;;;;5318:53:54;386:152:52;5274:10:54;5318:53;;386:152:52;;;;;;;;;;;;;;:::i;:::-;;;:::i;:::-;;;:::i;:::-;;;;;;;;;;;2837:5:50;;;:::i;386:152:52:-;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;:::i;:::-;;;;;;;;;;;1158:9:54;386:152:52;;;;;;:::i;:::-;3029:16:61;;;3007:39;3029:16;;3007:39;:::i;:::-;3163:12;;;386:152:52;;3177:15:61;;386:152:52;;;3086:107:61;3163:12;3086:107;;;1018:166;386:152:52;;;1018:166:61;;386:152:52;3151:10:61;1018:166;;;386:152:52;1018:166:61;;;386:152:52;1018:166:61;;;386:152:52;3086:107:61;1018:166;3086:107;;;;;;;;;;;:::i;:::-;386:152:52;3063:140:61;;1158:9:54;;:::i;386:152:52:-;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;1706:15:50;;;;;:42;1702:97;;2078:20:61;;386:152:52;2078:20:61;;;1884:35:50;1921:5;2078:20:61;2059:40;1983:20:50;2078::61;;2059:40;:::i;:::-;386:152:52;;;;;;;;;2138:95:61;386:152:52;2138:95:61;;386:152:52;433:172:61;386:152:52;;;661:173:61;;386:152:52;;661:173:61;;386:152:52;;661:173:61;;386:152:52;;2138:95:61;;;386:152:52;2138:95:61;;:::i;:::-;386:152:52;2128:106:61;;1884:35:50;:::i;:::-;1921:5;;:::i;:::-;1954:20;386:152:52;;;1983:20:50;;:::i;1702:97::-;1757:42;386:152:52;1757:42:50;386:152:52;;;;1757:42:50;386:152:52;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;2168:15:50;;;;;:41;2164:95;;2375:19:61;;;;;;;386:152:52;2443:25:61;;;:::i;:::-;2483:13;386:152:52;2498:14:61;;;;;;386:152:52;;;2344:34:50;2380:5;386:152:52;;;;;;;;2721:30:61;;661:173;386:152:52;2721:30:61;;661:173;;;:::i;2721:30::-;386:152:52;2711:41:61;;386:152:52;;;;;;;;;2643:201:61;386:152:52;2643:201:61;;386:152:52;661:173:61;386:152:52;;;661:173:61;;386:152:52;;661:173:61;;386:152:52;;661:173:61;;386:152:52;;2643:201:61;;;;;;:::i;2380:5:50:-;386:152:52;;2485:19:50;;;386:152:52;2530:13:50;386:152:52;2545:10:50;;;;;;386:152:52;2557:3:50;2596:19;2627:7;2596:19;;:22;386:152:52;2596:19:50;;;:22;:::i;:::-;;2627:7;:::i;:::-;386:152:52;2530:13:50;;2514:3:61;386:152:52;2570:19:61;;;;;;;2551:42;2570:22;:19;;;:22;:::i;:::-;;2551:42;:::i;:::-;2533:60;;;;:::i;:::-;386:152:52;;2483:13:61;;;;;;;;;386:152:52;;;;;;;;;;;;;;;;:::i;:::-;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;;;;;;;:::i;:::-;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;1623:9:54;386:152:52;;;;;;:::i;:::-;;;;4133:80:61;386:152:52;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;4133:80:61;;;;;;386:152:52;;1621:102:61;;;;;;;;;;386:152:52;1621:102:61;;;;;386:152:52;1621:102:61;;4133:80;386:152:52;4133:80:61;;;;;;:::i;:::-;386:152:52;4123:91:61;;4256:39;4278:16;;4256:39;:::i;:::-;386:152:52;4377:12:61;;;386:152:52;;4391:15:61;;;386:152:52;;;4322:94:61;;;386:152:52;;;1621:102:61;;;386:152:52;;;;4365:10:61;1621:102;;;386:152:52;1621:102:61;;;386:152:52;1621:102:61;;;386:152:52;;;;;;1621:102:61;;;386:152:52;4322:94:61;386:152:52;1621:102:61;;;4322:94;1621:102;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;3098:3:50;3086:10;;;;;;386:152:52;;;;;;;;;;;;;;;3279:20:50;386:152:52;;;;;;;:::i;:::-;;;;;;:::i;:::-;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;:::i;:::-;;;;;;;;;;;;;3279:20:50;:::i;:::-;386:152:52;3071:13:50;;386:152:52;;;;;;;;;;;;;;;:::o;:::-;;-1:-1:-1;386:152:52;;;;;-1:-1:-1;386:152:52;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;:::o;:::-;;;;;;;;;;;:::o;:::-;;;;;;;;;;;:::o;:::-;;;;;;;;;;;:::o;:::-;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;:::o;:::-;;;;;;;;;;;;;;:::i;:::-;;;;;;:::i;:::-;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;:::o;:::-;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;1186:225:51;1270:13;1287:16;1270:33;1287:16;;1318:24;1186:225;:::o;1270:134::-;386:152:52;;1632:60:51;;;386:152:52;789:80:51;386:152:52;;717:20:51;386:152:52;;;;1270:13:51;386:152:52;;;;1686:4:51;386:152:52;;;;;1632:60:51;;;;;;:::i;:::-;386:152:52;1622:71:51;;1186:225;:::o;386:152:52:-;;;;;;;;;;;;:::o;:::-;;;;;;;;;;:::o;3478:737:50:-;;;;;386:152:52;;;-1:-1:-1;386:152:52;3606:9:50;386:152:52;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;3629:10:50;386:152:52;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;;;;;;3655:15:50;;:36;3651:85;;386:152:52;;;3795:30:50;386:152:52;3795:30:50;;3791:289;;3478:737;386:152:52;4161:47:50;386:152:52;;;;;;;;;4161:47:50;:::i;:::-;3478:737::o;3791:289::-;386:152:52;;;;3845:18:50;3841:229;3845:18;;;3890:32;;-1:-1:-1;3890:32:50;;386:152:52;;-1:-1:-1;3890:32:50;3841:229;386:152:52;;;;;;;;;;;;;;;;;;;;;3791:289:50;;3651:85;3700:36;-1:-1:-1;3700:36:50;;386:152:52;;-1:-1:-1;3700:36:50;2076:704:54;;;;;2339:31;386:152:52;2403:15:54;;;;386:152:52;2385:15:54;;:33;2381:79;;2492:16;2339:31;2492:16;;:23;386:152:52;2474:41:54;;;2470:92;;2599:12;;;2666:5;2599:12;2640:24;2599:12;;;2339:31;386:152:52;2599:12:54;;386:152:52;2599:12:54;;:::i;:::-;2640:24;:::i;2666:5::-;2689:16;386:152:52;;2737:18:54;386:152:52;;;;;;;;;;2757:15:54;386:152:52;2757:15:54;:::i;2470:92::-;2524:38;-1:-1:-1;2524:38:54;;386:152:52;;-1:-1:-1;2524:38:54;386:152:52;;;;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;:::i;:::-;;;;;;;;:::o;661:173:61:-;386:152:52;;1621:102:61;;;;;661:173;;;;;;;;;;;:::o;:::-;;;386:152:52;;1621:102:61;661:173;;;;;;;;;;;;1757:167:51;1887:18;;:::i;:::-;386:152:52;;;1858:58:51;;;;386:152:52;;;;;;;;;;;;;1858:58:51;;;;;;:::i;386:152:52:-;;;;;;;;;;;;;;;;;:::o;700:1109:62:-;863:25;;;;933:2;913:22;;933:2;;964:41;;;;;;:::i;:::-;955:50;;625:68;1043:2;625:68;;;;;;-1:-1:-1;625:68:62;;1043:2;625:68;;;1033:13;625:68;;909:490;386:152:52;;;;;625:68:62;;;;;386:152:52;625:68:62;;386:152:52;625:68:62;;;386:152:52;1429:24:62;;;;;;;;;386:152:52;-1:-1:-1;1429:24:62;386:152:52;1471:20:62;;;1467:51;;386:152:52;;1536:23:62;1532:51;;700:1109::o;1532:51::-;1568:15;-1:-1:-1;1568:15:62;;-1:-1:-1;1568:15:62;1467:51;1500:18;-1:-1:-1;1500:18:62;;-1:-1:-1;1500:18:62;1429:24;386:152:52;;;-1:-1:-1;386:152:52;;;;;909:490:62;1092:2;1072:22;;1092:2;;1180:41;;;;;;:::i;:::-;1170:51;1312:2;626:66;1243:19;;386:152:52;625:68:62;386:152:52;625:68:62;;;;;;;;1280:34;-1:-1:-1;1280:34:62;625:68;;1280:34;909:490;;625:68;;-1:-1:-1;625:68:62;;;;;-1:-1:-1;625:68:62;1068:331;1360:24;-1:-1:-1;1360:24:62;;-1:-1:-1;1360:24:62;859:944;386:152:52;;;;;;;;;;;1634:57:62;;;;;;;386:152:52;1634:57:62;;;;;386:152:52;;;;;;;;;;;;;;1621:102:61;-1:-1:-1;1621:102:61;;;;;;386:152:52;;;;1634:57:62;;386:152:52;;1634:57:62;;;;;;;-1:-1:-1;1634:57:62;;;859:944;386:152:52;;;;;1709:48:62;1705:87;;700:1109::o;1705:87::-;1766:26;-1:-1:-1;1766:26:62;1634:57;-1:-1:-1;1766:26:62;1634:57;;;386:152:52;1634:57:62;;386:152:52;1634:57:62;;;;;;386:152:52;1634:57:62;;;:::i;:::-;;;386:152:52;;;;;;;;;;;;;1634:57:62;;;;;-1:-1:-1;1634:57:62;;5677:530:50;;386:152:52;5797:13:50;;;386:152:52;;;;;;5876:14:50;386:152:52;;5920:18:50;5876:14;;;;386:152:52;;5920:18:50;;386:152:52;;;;;;-1:-1:-1;386:152:52;5982:9:50;5876:14;386:152:52;5920:18:50;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;;;6029:22:50;6025:49;;6144:56;;386:152:52;;6144:56:50;;843:40:60;386:152:52;;893:15:60;386:152:52;;893:15:60;386:152:52;843:79:60;1883:3;386:152:52;;;5982:9:50;386:152:52;;;;;1834:52:60;:61;1001:59;;5920:18:50;386:152:52;;;;;6144:56:50;;386:152:52;;;;;;;;;;;;;;;;;;;;;;;;;;6144:56:50;;;;5677:530::o;843:79:60:-;;386:152:52;843:79:60;;;3938:1194:54;;;;;4205:16;;386:152:52;4261:15:54;;;;386:152:52;4243:15:54;;:33;4239:79;;4332:38;;;;4328:67;;4498:5;4432:12;4472:24;4432:12;;;;;;386:152:52;4432:12:54;;:::i;4498:5::-;-1:-1:-1;4559:16:54;;;;;;3938:1194;;;;;;:::o;4577:3::-;4636:19;:16;;;:19;:::i;:::-;;4432:12;4699:18;;;;;:::i;:::-;:34;386:152:52;4432:12:54;4774:16;;386:152:52;4756:34:54;;;4752:78;;4853:20;;;386:152:52;4853:20:54;;4849:253;;4577:3;;;386:152:52;4544:13:54;;4849:253;386:152:52;5067:15:54;386:152:52;;;5044:18:54;:21;:18;;;;;:::i;:21::-;5067:15;;:::i;:::-;4849:253;;;;4328:67;4379:16;-1:-1:-1;4379:16:54;;-1:-1:-1;4379:16:54;1328:1616:49;;-1:-1:-1;1532:1355:49;1328:1616;1532:1355;1328:1616;;;1532:1355;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;1532:1355:49;;;;;386:152:52;;;1328:1616:49:o;386:152:52:-;1532:1355:49;;386:152:52;;;;1532:1355:49;;386:152:52;;;;1532:1355:49;386:152:52;;;;1532:1355:49;386:152:52;;;;5539:229:61;386:152:52;;5710:50:61;;;;386:152:52;895:59:61;386:152:52;;;895:59:61;;386:152:52;;895:59:61;;386:152:52;895:59:61;;;;;386:152:52;895:59:61;5710:50;;;;;;:::i;6251:293:54:-;;386:152:52;6409:1:54;625:68:62;;;386:152:52;;;-1:-1:-1;386:152:52;-1:-1:-1;386:152:52;;;-1:-1:-1;386:152:52;;5993:1:54;386:152:52;-1:-1:-1;386:152:52;;;;-1:-1:-1;386:152:52;;;;6448:33:54;386:152:52;;;6496:13:54;:18;6492:45;;6251:293::o;5345:188:61:-;386:152:52;;;289:87:61;5480:45;;;386:152:52;289:87:61;386:152:52;;;289:87:61;;386:152:52;;289:87:61;;386:152:52;;5480:45:61;289:87;;;386:152:52;289:87:61;;;386:152:52;289:87:61;386:152:52;289:87:61;;;386:152:52;289:87:61;;;386:152:52;289:87:61;;386:152:52;289:87:61;;;386:152:52;289:87:61;5480:45;;;;;;:::i",
+    "linkReferences": {},
+    "immutableReferences": {
+      "46688": [
+        {
+          "start": 6166,
+          "length": 32
+        }
+      ],
+      "46690": [
+        {
+          "start": 6128,
+          "length": 32
+        }
+      ]
+    }
+  },
+  "methodIdentifiers": {
+    "DOMAIN_SEPARATOR()": "3644e515",
+    "allowance(address,address,address)": "927da105",
+    "approve(address,address,uint160,uint48)": "87517c45",
+    "invalidateNonces(address,address,uint48)": "65d9723c",
+    "invalidateUnorderedNonces(uint256,uint256)": "3ff9dcb1",
+    "lockdown((address,address)[])": "cc53287f",
+    "nonceBitmap(address,uint256)": "4fe02b44",
+    "permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)": "2b67b570",
+    "permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)": "2a2d80d1",
+    "permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)": "30f28b7a",
+    "permitTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes)": "edd9444b",
+    "permitWitnessTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes32,string,bytes)": "137c29fe",
+    "permitWitnessTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes32,string,bytes)": "fe8ec1a7",
+    "transferFrom((address,address,uint160,address)[])": "0d58b1db",
+    "transferFrom(address,address,uint160,address)": "36c78516"
+  },
+  "rawMetadata": "{\"compiler\":{\"version\":\"0.8.33+commit.64118f21\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\"name\":\"AllowanceExpired\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ExcessiveInvalidation\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"InsufficientAllowance\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"maxAmount\",\"type\":\"uint256\"}],\"name\":\"InvalidAmount\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidContractSignature\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidNonce\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidSignature\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidSignatureLength\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidSigner\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"LengthMismatch\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"signatureDeadline\",\"type\":\"uint256\"}],\"name\":\"SignatureExpired\",\"type\":\"error\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"indexed\":false,\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"}],\"name\":\"Approval\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"}],\"name\":\"Lockdown\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint48\",\"name\":\"newNonce\",\"type\":\"uint48\"},{\"indexed\":false,\"internalType\":\"uint48\",\"name\":\"oldNonce\",\"type\":\"uint48\"}],\"name\":\"NonceInvalidation\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"indexed\":false,\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"},{\"indexed\":false,\"internalType\":\"uint48\",\"name\":\"nonce\",\"type\":\"uint48\"}],\"name\":\"Permit\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"word\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"mask\",\"type\":\"uint256\"}],\"name\":\"UnorderedNonceInvalidation\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"DOMAIN_SEPARATOR\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"allowance\",\"outputs\":[{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"},{\"internalType\":\"uint48\",\"name\":\"nonce\",\"type\":\"uint48\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"}],\"name\":\"approve\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"internalType\":\"uint48\",\"name\":\"newNonce\",\"type\":\"uint48\"}],\"name\":\"invalidateNonces\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"wordPos\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"mask\",\"type\":\"uint256\"}],\"name\":\"invalidateUnorderedNonces\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"}],\"internalType\":\"struct IAllowanceTransfer.TokenSpenderPair[]\",\"name\":\"approvals\",\"type\":\"tuple[]\"}],\"name\":\"lockdown\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"name\":\"nonceBitmap\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"},{\"internalType\":\"uint48\",\"name\":\"nonce\",\"type\":\"uint48\"}],\"internalType\":\"struct IAllowanceTransfer.PermitDetails[]\",\"name\":\"details\",\"type\":\"tuple[]\"},{\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"sigDeadline\",\"type\":\"uint256\"}],\"internalType\":\"struct IAllowanceTransfer.PermitBatch\",\"name\":\"permitBatch\",\"type\":\"tuple\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"uint48\",\"name\":\"expiration\",\"type\":\"uint48\"},{\"internalType\":\"uint48\",\"name\":\"nonce\",\"type\":\"uint48\"}],\"internalType\":\"struct IAllowanceTransfer.PermitDetails\",\"name\":\"details\",\"type\":\"tuple\"},{\"internalType\":\"address\",\"name\":\"spender\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"sigDeadline\",\"type\":\"uint256\"}],\"internalType\":\"struct IAllowanceTransfer.PermitSingle\",\"name\":\"permitSingle\",\"type\":\"tuple\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.TokenPermissions\",\"name\":\"permitted\",\"type\":\"tuple\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.PermitTransferFrom\",\"name\":\"permit\",\"type\":\"tuple\"},{\"components\":[{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"requestedAmount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.SignatureTransferDetails\",\"name\":\"transferDetails\",\"type\":\"tuple\"},{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permitTransferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.TokenPermissions[]\",\"name\":\"permitted\",\"type\":\"tuple[]\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.PermitBatchTransferFrom\",\"name\":\"permit\",\"type\":\"tuple\"},{\"components\":[{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"requestedAmount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.SignatureTransferDetails[]\",\"name\":\"transferDetails\",\"type\":\"tuple[]\"},{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permitTransferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.TokenPermissions\",\"name\":\"permitted\",\"type\":\"tuple\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.PermitTransferFrom\",\"name\":\"permit\",\"type\":\"tuple\"},{\"components\":[{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"requestedAmount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.SignatureTransferDetails\",\"name\":\"transferDetails\",\"type\":\"tuple\"},{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"internalType\":\"bytes32\",\"name\":\"witness\",\"type\":\"bytes32\"},{\"internalType\":\"string\",\"name\":\"witnessTypeString\",\"type\":\"string\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permitWitnessTransferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.TokenPermissions[]\",\"name\":\"permitted\",\"type\":\"tuple[]\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.PermitBatchTransferFrom\",\"name\":\"permit\",\"type\":\"tuple\"},{\"components\":[{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"requestedAmount\",\"type\":\"uint256\"}],\"internalType\":\"struct ISignatureTransfer.SignatureTransferDetails[]\",\"name\":\"transferDetails\",\"type\":\"tuple[]\"},{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"internalType\":\"bytes32\",\"name\":\"witness\",\"type\":\"bytes32\"},{\"internalType\":\"string\",\"name\":\"witnessTypeString\",\"type\":\"string\"},{\"internalType\":\"bytes\",\"name\":\"signature\",\"type\":\"bytes\"}],\"name\":\"permitWitnessTransferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"components\":[{\"internalType\":\"address\",\"name\":\"from\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"internalType\":\"struct IAllowanceTransfer.AllowanceTransferDetails[]\",\"name\":\"transferDetails\",\"type\":\"tuple[]\"}],\"name\":\"transferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"from\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"internalType\":\"uint160\",\"name\":\"amount\",\"type\":\"uint160\"},{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"name\":\"transferFrom\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"details\":\"Users must approve Permit2 before calling any of the transfer functions.\",\"errors\":{\"AllowanceExpired(uint256)\":[{\"params\":{\"deadline\":\"The timestamp at which the allowed amount is no longer valid\"}}],\"InsufficientAllowance(uint256)\":[{\"params\":{\"amount\":\"The maximum amount allowed\"}}],\"InvalidAmount(uint256)\":[{\"params\":{\"maxAmount\":\"The maximum amount a spender can request to transfer\"}}],\"LengthMismatch()\":[{\"details\":\"If the spender does not need to transfer the number of tokens permitted, the spender can request amount 0 to be transferred\"}],\"SignatureExpired(uint256)\":[{\"params\":{\"signatureDeadline\":\"The timestamp at which a signature is no longer valid\"}}]},\"kind\":\"dev\",\"methods\":{\"DOMAIN_SEPARATOR()\":{\"details\":\"Uses cached version if chainid and address are unchanged from construction.\"},\"approve(address,address,uint160,uint48)\":{\"details\":\"The packed allowance also holds a nonce, which will stay unchanged in approveSetting amount to type(uint160).max sets an unlimited approval\",\"params\":{\"amount\":\"The approved amount of the token\",\"expiration\":\"The timestamp at which the approval is no longer valid\",\"spender\":\"The spender address to approve\",\"token\":\"The token to approve\"}},\"invalidateNonces(address,address,uint48)\":{\"details\":\"Can't invalidate more than 2**16 nonces per transaction.\",\"params\":{\"newNonce\":\"The new nonce to set. Invalidates all nonces less than it.\",\"spender\":\"The spender to invalidate nonces for\",\"token\":\"The token to invalidate nonces for\"}},\"invalidateUnorderedNonces(uint256,uint256)\":{\"details\":\"The wordPos is maxed at type(uint248).max\",\"params\":{\"mask\":\"A bitmap masked against msg.sender's current bitmap at the word position\",\"wordPos\":\"A number to index the nonceBitmap at\"}},\"lockdown((address,address)[])\":{\"params\":{\"approvals\":\"Array of approvals to revoke.\"}},\"permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)\":{\"details\":\"May fail if the owner's nonce was invalidated in-flight by invalidateNonce\",\"params\":{\"owner\":\"The owner of the tokens being approved\",\"permitSingle\":\"Data signed over by the owner specifying the terms of approval\",\"signature\":\"The owner's signature over the permit data\"}},\"permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)\":{\"details\":\"May fail if the owner's nonce was invalidated in-flight by invalidateNonce\",\"params\":{\"owner\":\"The owner of the tokens being approved\",\"permitBatch\":\"Data signed over by the owner specifying the terms of approval\",\"signature\":\"The owner's signature over the permit data\"}},\"permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)\":{\"details\":\"Reverts if the requested amount is greater than the permitted signed amount\",\"params\":{\"owner\":\"The owner of the tokens to transfer\",\"permit\":\"The permit data signed over by the owner\",\"signature\":\"The signature to verify\",\"transferDetails\":\"The spender's requested transfer details for the permitted token\"}},\"permitTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes)\":{\"params\":{\"owner\":\"The owner of the tokens to transfer\",\"permit\":\"The permit data signed over by the owner\",\"signature\":\"The signature to verify\",\"transferDetails\":\"Specifies the recipient and requested amount for the token transfer\"}},\"permitWitnessTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes32,string,bytes)\":{\"details\":\"The witness type string must follow EIP712 ordering of nested structs and must include the TokenPermissions type definitionReverts if the requested amount is greater than the permitted signed amount\",\"params\":{\"owner\":\"The owner of the tokens to transfer\",\"permit\":\"The permit data signed over by the owner\",\"signature\":\"The signature to verify\",\"transferDetails\":\"The spender's requested transfer details for the permitted token\",\"witness\":\"Extra data to include when checking the user signature\",\"witnessTypeString\":\"The EIP-712 type definition for remaining string stub of the typehash\"}},\"permitWitnessTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes32,string,bytes)\":{\"details\":\"The witness type string must follow EIP712 ordering of nested structs and must include the TokenPermissions type definition\",\"params\":{\"owner\":\"The owner of the tokens to transfer\",\"permit\":\"The permit data signed over by the owner\",\"signature\":\"The signature to verify\",\"transferDetails\":\"Specifies the recipient and requested amount for the token transfer\",\"witness\":\"Extra data to include when checking the user signature\",\"witnessTypeString\":\"The EIP-712 type definition for remaining string stub of the typehash\"}},\"transferFrom((address,address,uint160,address)[])\":{\"details\":\"Requires the from addresses to have approved at least the desired amount of tokens to msg.sender.\",\"params\":{\"transferDetails\":\"Array of owners, recipients, amounts, and tokens for the transfers\"}},\"transferFrom(address,address,uint160,address)\":{\"details\":\"Requires the from address to have approved at least the desired amount of tokens to msg.sender.\",\"params\":{\"amount\":\"The amount of the token to transfer\",\"from\":\"The address to transfer from\",\"to\":\"The address of the recipient\",\"token\":\"The token address to transfer\"}}},\"version\":1},\"userdoc\":{\"errors\":{\"AllowanceExpired(uint256)\":[{\"notice\":\"Thrown when an allowance on a token has expired.\"}],\"ExcessiveInvalidation()\":[{\"notice\":\"Thrown when too many nonces are invalidated.\"}],\"InsufficientAllowance(uint256)\":[{\"notice\":\"Thrown when an allowance on a token has been depleted.\"}],\"InvalidAmount(uint256)\":[{\"notice\":\"Thrown when the requested amount for a transfer is larger than the permissioned amount\"}],\"InvalidContractSignature()\":[{\"notice\":\"Thrown when the recovered contract signature is incorrect\"}],\"InvalidNonce()\":[{\"notice\":\"Thrown when validating that the inputted nonce has not been used\"}],\"InvalidSignature()\":[{\"notice\":\"Thrown when the recovered signer is equal to the zero address\"}],\"InvalidSignatureLength()\":[{\"notice\":\"Thrown when the passed in signature is not a valid length\"}],\"InvalidSigner()\":[{\"notice\":\"Thrown when the recovered signer does not equal the claimedSigner\"}],\"LengthMismatch()\":[{\"notice\":\"Thrown when the number of tokens permissioned to a spender does not match the number of tokens being transferred\"}],\"SignatureExpired(uint256)\":[{\"notice\":\"Thrown when validating an inputted signature that is stale\"}]},\"events\":{\"Approval(address,address,address,uint160,uint48)\":{\"notice\":\"Emits an event when the owner successfully sets permissions on a token for the spender.\"},\"Lockdown(address,address,address)\":{\"notice\":\"Emits an event when the owner sets the allowance back to 0 with the lockdown function.\"},\"NonceInvalidation(address,address,address,uint48,uint48)\":{\"notice\":\"Emits an event when the owner successfully invalidates an ordered nonce.\"},\"Permit(address,address,address,uint160,uint48,uint48)\":{\"notice\":\"Emits an event when the owner successfully sets permissions using a permit signature on a token for the spender.\"},\"UnorderedNonceInvalidation(address,uint256,uint256)\":{\"notice\":\"Emits an event when the owner successfully invalidates an unordered nonce.\"}},\"kind\":\"user\",\"methods\":{\"DOMAIN_SEPARATOR()\":{\"notice\":\"Returns the domain separator for the current chain.\"},\"allowance(address,address,address)\":{\"notice\":\"Maps users to tokens to spender addresses and information about the approval on the token\"},\"approve(address,address,uint160,uint48)\":{\"notice\":\"Approves the spender to use up to amount of the specified token up until the expiration\"},\"invalidateNonces(address,address,uint48)\":{\"notice\":\"Invalidate nonces for a given (token, spender) pair\"},\"invalidateUnorderedNonces(uint256,uint256)\":{\"notice\":\"Invalidates the bits specified in mask for the bitmap at the word position\"},\"lockdown((address,address)[])\":{\"notice\":\"Enables performing a \\\"lockdown\\\" of the sender's Permit2 identity by batch revoking approvals\"},\"nonceBitmap(address,uint256)\":{\"notice\":\"A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\"},\"permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)\":{\"notice\":\"Permit a spender to a given amount of the owners token via the owner's EIP-712 signature\"},\"permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)\":{\"notice\":\"Permit a spender to the signed amounts of the owners tokens via the owner's EIP-712 signature\"},\"permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)\":{\"notice\":\"Transfers a token using a signed permit message\"},\"permitTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes)\":{\"notice\":\"Transfers multiple tokens using a signed permit message\"},\"permitWitnessTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes32,string,bytes)\":{\"notice\":\"Transfers a token using a signed permit messageIncludes extra data provided by the caller to verify signature over\"},\"permitWitnessTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes32,string,bytes)\":{\"notice\":\"Transfers multiple tokens using a signed permit messageIncludes extra data provided by the caller to verify signature over\"},\"transferFrom((address,address,uint160,address)[])\":{\"notice\":\"Transfer approved tokens in a batch\"},\"transferFrom(address,address,uint160,address)\":{\"notice\":\"Transfer approved tokens from one address to another\"}},\"notice\":\"Permit2 handles signature-based transfers in SignatureTransfer and allowance-based transfers in AllowanceTransfer.\",\"version\":1}},\"settings\":{\"compilationTarget\":{\"lib/permit2/src/Permit2.sol\":\"Permit2\"},\"evmVersion\":\"prague\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":100000},\"remappings\":[\":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/\",\":@permit2/=lib/permit2/\",\":ds-test/=lib/permit2/lib/forge-std/lib/ds-test/src/\",\":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/\",\":forge-gas-snapshot/=lib/permit2/lib/forge-gas-snapshot/src/\",\":forge-std/=lib/forge-std/src/\",\":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/\",\":openzeppelin-contracts/=lib/openzeppelin-contracts/\",\":permit2/=lib/permit2/\",\":solmate/=lib/permit2/lib/solmate/\"],\"viaIR\":true},\"sources\":{\"lib/permit2/lib/solmate/src/tokens/ERC20.sol\":{\"keccak256\":\"0xcdfd8db76b2a3415620e4d18cc5545f3d50de792dbf2c3dd5adb40cbe6f94b10\",\"license\":\"AGPL-3.0-only\",\"urls\":[\"bzz-raw://57b3ab70cde374af1cf2c9888636e8de6cf660f087b1c9abd805e9271e19fa35\",\"dweb:/ipfs/QmNrLDBAHYFjpjSd12jerm1AdBkDqEYUUaXgnT854BUZ97\"]},\"lib/permit2/lib/solmate/src/utils/SafeTransferLib.sol\":{\"keccak256\":\"0xbadf3d708cf532b12f75f78a1d423135954b63774a6d4ba15914a551d348db8a\",\"license\":\"AGPL-3.0-only\",\"urls\":[\"bzz-raw://88ac8256bd520d1b8e6f9c4ac9e8777bffdc4a6c8afb1a848f596665779a55b4\",\"dweb:/ipfs/QmXx7X1dxe6f5VM91vgQ5BA4r2eF97GWDcQDrgHytcvfjU\"]},\"lib/permit2/src/AllowanceTransfer.sol\":{\"keccak256\":\"0xfe9d8eda48ab61cea33f499c4da3095ae71f59489eeb06367d9ddaa30eacfcf2\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://9c8295aecc34ba84a3541c5ff71b8cb36e351b1b8ffed39a081c5589bbfa15ef\",\"dweb:/ipfs/QmXsuP4VDQuSs4FMvExd9u1DpZ5qb4Na6ux1T8RfXAPNBp\"]},\"lib/permit2/src/EIP712.sol\":{\"keccak256\":\"0x40fe02ab7a8d0598b631c7c19b5bc9747ef7fc7ec2206e0bfc291c515ae1b6a8\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://f2033433c0811cec0859710da0b97d4bc3e9262d33ee8d875f8a76fca9fbe3d4\",\"dweb:/ipfs/QmeKuB2CzvzFtKsqAWpEed6MdUZ8seaoY9a5bWBprwg8s7\"]},\"lib/permit2/src/Permit2.sol\":{\"keccak256\":\"0x8ffad72e97e17c0ae782244217d2eeb3b63ec131c529197635b9ea03230d2216\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://5987dacec0e138854ec24be9fb2eb8aea6f201bc9f8e98e4eca2ad5b754a8b55\",\"dweb:/ipfs/QmNrWWb9xyprPV8j279CEiiHkxvDag9i5ietHL2AN79z9T\"]},\"lib/permit2/src/PermitErrors.sol\":{\"keccak256\":\"0xe255796f67b102e3a8f27764b4cc4332621890582b776f44b9bbe329f22a7e1b\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://ee6e3e78e5e913ba5f11248a3569da9ba64fd0daba44daae4c4ddfb8792a82f5\",\"dweb:/ipfs/QmdWM5gwGjvdkxGAGMEsmZxegwKJdkD2DbtKYT4mnvbrX7\"]},\"lib/permit2/src/SignatureTransfer.sol\":{\"keccak256\":\"0xa2737074b0426c2989a0a69267c01ef7abf88e9148bc2edb6d2a42631ce3a6a9\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://272ae09c4a98e41272ce535771a3cdac2513034c266d12fcca331941fe4bac83\",\"dweb:/ipfs/QmUhKY49vj8iabs3xqtPpm59NdBNCESn1YhLowPD5BoT4w\"]},\"lib/permit2/src/interfaces/IAllowanceTransfer.sol\":{\"keccak256\":\"0x37f0ac203b6ef605c9533e1a739477e8e9dcea90710b40e645a367f8a21ace29\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://e0104d72aeaec1cd66cc232e7de7b7ead08608efcc179491b8a66387614670b0\",\"dweb:/ipfs/QmfAZDyuNC9FXXbnJUwqHNwmAK6uRrXxtWEytLsxjskPsN\"]},\"lib/permit2/src/interfaces/IEIP712.sol\":{\"keccak256\":\"0xfdccf2b9639070803cd0e4198427fb0df3cc452ca59bd3b8a0d957a9a4254138\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://f7c936ac42ce89e827db905a1544397f8bdf46db34cdb6aa1b90dea42fdb4c72\",\"dweb:/ipfs/QmVgurxo1N31qZqkPBirw9Z7S9tLYmv6jSwQp8R8ur2cBk\"]},\"lib/permit2/src/interfaces/IERC1271.sol\":{\"keccak256\":\"0x0a546b8535127fb4a49d36d5f306fd5a8bbe6125a1852f935b9bb85a04c1acef\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://4b99651e2df98e283a97c46d8d1ac4eff0d6a3618e25f7f85294472a670b541c\",\"dweb:/ipfs/QmYRy5G8fXE8BfmyvGEbESEYZPPg3zJEFxHzR5GJZEMMTk\"]},\"lib/permit2/src/interfaces/ISignatureTransfer.sol\":{\"keccak256\":\"0xe6df9966f8841dc3958ee86169c89de97e7f614c81c28b9dc947b12d732df64e\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://3d4eafdee7f48c3be8350a94eb6edd0bfb2af2c105df65787a77174f356c0317\",\"dweb:/ipfs/QmY1j2adeeAhNpn6cUuthemxGCdLXHTfyMh9yTKsY4mZ2d\"]},\"lib/permit2/src/libraries/Allowance.sol\":{\"keccak256\":\"0x65ee20fb1a77d4e25dff2feb84027ff9096b065b6fc064c80f9eee49f1f9d498\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://8f65d62fc64a55b6e3aad9932959ab3f47d701c45f95622215aca0ba076f1a7d\",\"dweb:/ipfs/QmZjDb4Nq9pssFefg8X9bwJNJ4RJEPD8vCaFR2Ur2N4boD\"]},\"lib/permit2/src/libraries/PermitHash.sol\":{\"keccak256\":\"0x54af80d9c3193934c6947c31f59b8f3d7918f83676fe92ed6136593ad591d478\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://5264001770be2cdeb7651e4d22af7edbc4e16da6d38747efeb4f54b5472ca5c5\",\"dweb:/ipfs/QmPvwau7DXw6stGQ14hpyTeLdYDYrrrdMnUfkQTPpMXQxz\"]},\"lib/permit2/src/libraries/SignatureVerification.sol\":{\"keccak256\":\"0x99f437ffe99aa1ff7885aec8b971f48efac00c6ebc59c02eec78c9ca850a5e30\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://9365414bdb67813d4ef6c89fa152dff05fc2a64992a1a4f212fa414dbdee3eab\",\"dweb:/ipfs/QmfJxSszF1rjmMoNXW5oQMo9gARMHAXYTu68fkZvdEu58i\"]}},\"version\":1}",
+  "metadata": {
+    "compiler": {
+      "version": "0.8.33+commit.64118f21"
+    },
+    "language": "Solidity",
+    "output": {
+      "abi": [
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "deadline",
+              "type": "uint256"
+            }
+          ],
+          "type": "error",
+          "name": "AllowanceExpired"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "ExcessiveInvalidation"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "amount",
+              "type": "uint256"
+            }
+          ],
+          "type": "error",
+          "name": "InsufficientAllowance"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "maxAmount",
+              "type": "uint256"
+            }
+          ],
+          "type": "error",
+          "name": "InvalidAmount"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "InvalidContractSignature"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "InvalidNonce"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "InvalidSignature"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "InvalidSignatureLength"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "InvalidSigner"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "LengthMismatch"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "signatureDeadline",
+              "type": "uint256"
+            }
+          ],
+          "type": "error",
+          "name": "SignatureExpired"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint160",
+              "name": "amount",
+              "type": "uint160",
+              "indexed": false
+            },
+            {
+              "internalType": "uint48",
+              "name": "expiration",
+              "type": "uint48",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Approval",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address",
+              "indexed": false
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Lockdown",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint48",
+              "name": "newNonce",
+              "type": "uint48",
+              "indexed": false
+            },
+            {
+              "internalType": "uint48",
+              "name": "oldNonce",
+              "type": "uint48",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "NonceInvalidation",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint160",
+              "name": "amount",
+              "type": "uint160",
+              "indexed": false
+            },
+            {
+              "internalType": "uint48",
+              "name": "expiration",
+              "type": "uint48",
+              "indexed": false
+            },
+            {
+              "internalType": "uint48",
+              "name": "nonce",
+              "type": "uint48",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Permit",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "word",
+              "type": "uint256",
+              "indexed": false
+            },
+            {
+              "internalType": "uint256",
+              "name": "mask",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "UnorderedNonceInvalidation",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "DOMAIN_SEPARATOR",
+          "outputs": [
+            {
+              "internalType": "bytes32",
+              "name": "",
+              "type": "bytes32"
+            }
+          ]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "",
+              "type": "address"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "allowance",
+          "outputs": [
+            {
+              "internalType": "uint160",
+              "name": "amount",
+              "type": "uint160"
+            },
+            {
+              "internalType": "uint48",
+              "name": "expiration",
+              "type": "uint48"
+            },
+            {
+              "internalType": "uint48",
+              "name": "nonce",
+              "type": "uint48"
+            }
+          ]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address"
+            },
+            {
+              "internalType": "uint160",
+              "name": "amount",
+              "type": "uint160"
+            },
+            {
+              "internalType": "uint48",
+              "name": "expiration",
+              "type": "uint48"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "approve"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "spender",
+              "type": "address"
+            },
+            {
+              "internalType": "uint48",
+              "name": "newNonce",
+              "type": "uint48"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "invalidateNonces"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "wordPos",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "mask",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "invalidateUnorderedNonces"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct IAllowanceTransfer.TokenSpenderPair[]",
+              "name": "approvals",
+              "type": "tuple[]",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "token",
+                  "type": "address"
+                },
+                {
+                  "internalType": "address",
+                  "name": "spender",
+                  "type": "address"
+                }
+              ]
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "lockdown"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "nonceBitmap",
+          "outputs": [
+            {
+              "internalType": "uint256",
+              "name": "",
+              "type": "uint256"
+            }
+          ]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "struct IAllowanceTransfer.PermitBatch",
+              "name": "permitBatch",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct IAllowanceTransfer.PermitDetails[]",
+                  "name": "details",
+                  "type": "tuple[]",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint160",
+                      "name": "amount",
+                      "type": "uint160"
+                    },
+                    {
+                      "internalType": "uint48",
+                      "name": "expiration",
+                      "type": "uint48"
+                    },
+                    {
+                      "internalType": "uint48",
+                      "name": "nonce",
+                      "type": "uint48"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "address",
+                  "name": "spender",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "sigDeadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permit"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "struct IAllowanceTransfer.PermitSingle",
+              "name": "permitSingle",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct IAllowanceTransfer.PermitDetails",
+                  "name": "details",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint160",
+                      "name": "amount",
+                      "type": "uint160"
+                    },
+                    {
+                      "internalType": "uint48",
+                      "name": "expiration",
+                      "type": "uint48"
+                    },
+                    {
+                      "internalType": "uint48",
+                      "name": "nonce",
+                      "type": "uint48"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "address",
+                  "name": "spender",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "sigDeadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permit"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct ISignatureTransfer.PermitTransferFrom",
+              "name": "permit",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct ISignatureTransfer.TokenPermissions",
+                  "name": "permitted",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint256",
+                      "name": "amount",
+                      "type": "uint256"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "nonce",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "deadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "struct ISignatureTransfer.SignatureTransferDetails",
+              "name": "transferDetails",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "to",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "requestedAmount",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permitTransferFrom"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct ISignatureTransfer.PermitBatchTransferFrom",
+              "name": "permit",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct ISignatureTransfer.TokenPermissions[]",
+                  "name": "permitted",
+                  "type": "tuple[]",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint256",
+                      "name": "amount",
+                      "type": "uint256"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "nonce",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "deadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "struct ISignatureTransfer.SignatureTransferDetails[]",
+              "name": "transferDetails",
+              "type": "tuple[]",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "to",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "requestedAmount",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permitTransferFrom"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct ISignatureTransfer.PermitTransferFrom",
+              "name": "permit",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct ISignatureTransfer.TokenPermissions",
+                  "name": "permitted",
+                  "type": "tuple",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint256",
+                      "name": "amount",
+                      "type": "uint256"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "nonce",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "deadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "struct ISignatureTransfer.SignatureTransferDetails",
+              "name": "transferDetails",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "to",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "requestedAmount",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "witness",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "string",
+              "name": "witnessTypeString",
+              "type": "string"
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permitWitnessTransferFrom"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct ISignatureTransfer.PermitBatchTransferFrom",
+              "name": "permit",
+              "type": "tuple",
+              "components": [
+                {
+                  "internalType": "struct ISignatureTransfer.TokenPermissions[]",
+                  "name": "permitted",
+                  "type": "tuple[]",
+                  "components": [
+                    {
+                      "internalType": "address",
+                      "name": "token",
+                      "type": "address"
+                    },
+                    {
+                      "internalType": "uint256",
+                      "name": "amount",
+                      "type": "uint256"
+                    }
+                  ]
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "nonce",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "deadline",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "struct ISignatureTransfer.SignatureTransferDetails[]",
+              "name": "transferDetails",
+              "type": "tuple[]",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "to",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "requestedAmount",
+                  "type": "uint256"
+                }
+              ]
+            },
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "witness",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "string",
+              "name": "witnessTypeString",
+              "type": "string"
+            },
+            {
+              "internalType": "bytes",
+              "name": "signature",
+              "type": "bytes"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "permitWitnessTransferFrom"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "struct IAllowanceTransfer.AllowanceTransferDetails[]",
+              "name": "transferDetails",
+              "type": "tuple[]",
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "from",
+                  "type": "address"
+                },
+                {
+                  "internalType": "address",
+                  "name": "to",
+                  "type": "address"
+                },
+                {
+                  "internalType": "uint160",
+                  "name": "amount",
+                  "type": "uint160"
+                },
+                {
+                  "internalType": "address",
+                  "name": "token",
+                  "type": "address"
+                }
+              ]
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "transferFrom"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "from",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "to",
+              "type": "address"
+            },
+            {
+              "internalType": "uint160",
+              "name": "amount",
+              "type": "uint160"
+            },
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "transferFrom"
+        }
+      ],
+      "devdoc": {
+        "kind": "dev",
+        "methods": {
+          "DOMAIN_SEPARATOR()": {
+            "details": "Uses cached version if chainid and address are unchanged from construction."
+          },
+          "approve(address,address,uint160,uint48)": {
+            "details": "The packed allowance also holds a nonce, which will stay unchanged in approveSetting amount to type(uint160).max sets an unlimited approval",
+            "params": {
+              "amount": "The approved amount of the token",
+              "expiration": "The timestamp at which the approval is no longer valid",
+              "spender": "The spender address to approve",
+              "token": "The token to approve"
+            }
+          },
+          "invalidateNonces(address,address,uint48)": {
+            "details": "Can't invalidate more than 2**16 nonces per transaction.",
+            "params": {
+              "newNonce": "The new nonce to set. Invalidates all nonces less than it.",
+              "spender": "The spender to invalidate nonces for",
+              "token": "The token to invalidate nonces for"
+            }
+          },
+          "invalidateUnorderedNonces(uint256,uint256)": {
+            "details": "The wordPos is maxed at type(uint248).max",
+            "params": {
+              "mask": "A bitmap masked against msg.sender's current bitmap at the word position",
+              "wordPos": "A number to index the nonceBitmap at"
+            }
+          },
+          "lockdown((address,address)[])": {
+            "params": {
+              "approvals": "Array of approvals to revoke."
+            }
+          },
+          "permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)": {
+            "details": "May fail if the owner's nonce was invalidated in-flight by invalidateNonce",
+            "params": {
+              "owner": "The owner of the tokens being approved",
+              "permitSingle": "Data signed over by the owner specifying the terms of approval",
+              "signature": "The owner's signature over the permit data"
+            }
+          },
+          "permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)": {
+            "details": "May fail if the owner's nonce was invalidated in-flight by invalidateNonce",
+            "params": {
+              "owner": "The owner of the tokens being approved",
+              "permitBatch": "Data signed over by the owner specifying the terms of approval",
+              "signature": "The owner's signature over the permit data"
+            }
+          },
+          "permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)": {
+            "details": "Reverts if the requested amount is greater than the permitted signed amount",
+            "params": {
+              "owner": "The owner of the tokens to transfer",
+              "permit": "The permit data signed over by the owner",
+              "signature": "The signature to verify",
+              "transferDetails": "The spender's requested transfer details for the permitted token"
+            }
+          },
+          "permitTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes)": {
+            "params": {
+              "owner": "The owner of the tokens to transfer",
+              "permit": "The permit data signed over by the owner",
+              "signature": "The signature to verify",
+              "transferDetails": "Specifies the recipient and requested amount for the token transfer"
+            }
+          },
+          "permitWitnessTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes32,string,bytes)": {
+            "details": "The witness type string must follow EIP712 ordering of nested structs and must include the TokenPermissions type definitionReverts if the requested amount is greater than the permitted signed amount",
+            "params": {
+              "owner": "The owner of the tokens to transfer",
+              "permit": "The permit data signed over by the owner",
+              "signature": "The signature to verify",
+              "transferDetails": "The spender's requested transfer details for the permitted token",
+              "witness": "Extra data to include when checking the user signature",
+              "witnessTypeString": "The EIP-712 type definition for remaining string stub of the typehash"
+            }
+          },
+          "permitWitnessTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes32,string,bytes)": {
+            "details": "The witness type string must follow EIP712 ordering of nested structs and must include the TokenPermissions type definition",
+            "params": {
+              "owner": "The owner of the tokens to transfer",
+              "permit": "The permit data signed over by the owner",
+              "signature": "The signature to verify",
+              "transferDetails": "Specifies the recipient and requested amount for the token transfer",
+              "witness": "Extra data to include when checking the user signature",
+              "witnessTypeString": "The EIP-712 type definition for remaining string stub of the typehash"
+            }
+          },
+          "transferFrom((address,address,uint160,address)[])": {
+            "details": "Requires the from addresses to have approved at least the desired amount of tokens to msg.sender.",
+            "params": {
+              "transferDetails": "Array of owners, recipients, amounts, and tokens for the transfers"
+            }
+          },
+          "transferFrom(address,address,uint160,address)": {
+            "details": "Requires the from address to have approved at least the desired amount of tokens to msg.sender.",
+            "params": {
+              "amount": "The amount of the token to transfer",
+              "from": "The address to transfer from",
+              "to": "The address of the recipient",
+              "token": "The token address to transfer"
+            }
+          }
+        },
+        "version": 1
+      },
+      "userdoc": {
+        "kind": "user",
+        "methods": {
+          "DOMAIN_SEPARATOR()": {
+            "notice": "Returns the domain separator for the current chain."
+          },
+          "allowance(address,address,address)": {
+            "notice": "Maps users to tokens to spender addresses and information about the approval on the token"
+          },
+          "approve(address,address,uint160,uint48)": {
+            "notice": "Approves the spender to use up to amount of the specified token up until the expiration"
+          },
+          "invalidateNonces(address,address,uint48)": {
+            "notice": "Invalidate nonces for a given (token, spender) pair"
+          },
+          "invalidateUnorderedNonces(uint256,uint256)": {
+            "notice": "Invalidates the bits specified in mask for the bitmap at the word position"
+          },
+          "lockdown((address,address)[])": {
+            "notice": "Enables performing a \"lockdown\" of the sender's Permit2 identity by batch revoking approvals"
+          },
+          "nonceBitmap(address,uint256)": {
+            "notice": "A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection"
+          },
+          "permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)": {
+            "notice": "Permit a spender to a given amount of the owners token via the owner's EIP-712 signature"
+          },
+          "permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)": {
+            "notice": "Permit a spender to the signed amounts of the owners tokens via the owner's EIP-712 signature"
+          },
+          "permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)": {
+            "notice": "Transfers a token using a signed permit message"
+          },
+          "permitTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes)": {
+            "notice": "Transfers multiple tokens using a signed permit message"
+          },
+          "permitWitnessTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes32,string,bytes)": {
+            "notice": "Transfers a token using a signed permit messageIncludes extra data provided by the caller to verify signature over"
+          },
+          "permitWitnessTransferFrom(((address,uint256)[],uint256,uint256),(address,uint256)[],address,bytes32,string,bytes)": {
+            "notice": "Transfers multiple tokens using a signed permit messageIncludes extra data provided by the caller to verify signature over"
+          },
+          "transferFrom((address,address,uint160,address)[])": {
+            "notice": "Transfer approved tokens in a batch"
+          },
+          "transferFrom(address,address,uint160,address)": {
+            "notice": "Transfer approved tokens from one address to another"
+          }
+        },
+        "version": 1
+      }
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@permit2/=lib/permit2/",
+        "ds-test/=lib/permit2/lib/forge-std/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        "forge-gas-snapshot/=lib/permit2/lib/forge-gas-snapshot/src/",
+        "forge-std/=lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "permit2/=lib/permit2/",
+        "solmate/=lib/permit2/lib/solmate/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 100000
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "lib/permit2/src/Permit2.sol": "Permit2"
+      },
+      "evmVersion": "prague",
+      "libraries": {},
+      "viaIR": true
+    },
+    "sources": {
+      "lib/permit2/lib/solmate/src/tokens/ERC20.sol": {
+        "keccak256": "0xcdfd8db76b2a3415620e4d18cc5545f3d50de792dbf2c3dd5adb40cbe6f94b10",
+        "urls": [
+          "bzz-raw://57b3ab70cde374af1cf2c9888636e8de6cf660f087b1c9abd805e9271e19fa35",
+          "dweb:/ipfs/QmNrLDBAHYFjpjSd12jerm1AdBkDqEYUUaXgnT854BUZ97"
+        ],
+        "license": "AGPL-3.0-only"
+      },
+      "lib/permit2/lib/solmate/src/utils/SafeTransferLib.sol": {
+        "keccak256": "0xbadf3d708cf532b12f75f78a1d423135954b63774a6d4ba15914a551d348db8a",
+        "urls": [
+          "bzz-raw://88ac8256bd520d1b8e6f9c4ac9e8777bffdc4a6c8afb1a848f596665779a55b4",
+          "dweb:/ipfs/QmXx7X1dxe6f5VM91vgQ5BA4r2eF97GWDcQDrgHytcvfjU"
+        ],
+        "license": "AGPL-3.0-only"
+      },
+      "lib/permit2/src/AllowanceTransfer.sol": {
+        "keccak256": "0xfe9d8eda48ab61cea33f499c4da3095ae71f59489eeb06367d9ddaa30eacfcf2",
+        "urls": [
+          "bzz-raw://9c8295aecc34ba84a3541c5ff71b8cb36e351b1b8ffed39a081c5589bbfa15ef",
+          "dweb:/ipfs/QmXsuP4VDQuSs4FMvExd9u1DpZ5qb4Na6ux1T8RfXAPNBp"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/EIP712.sol": {
+        "keccak256": "0x40fe02ab7a8d0598b631c7c19b5bc9747ef7fc7ec2206e0bfc291c515ae1b6a8",
+        "urls": [
+          "bzz-raw://f2033433c0811cec0859710da0b97d4bc3e9262d33ee8d875f8a76fca9fbe3d4",
+          "dweb:/ipfs/QmeKuB2CzvzFtKsqAWpEed6MdUZ8seaoY9a5bWBprwg8s7"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/Permit2.sol": {
+        "keccak256": "0x8ffad72e97e17c0ae782244217d2eeb3b63ec131c529197635b9ea03230d2216",
+        "urls": [
+          "bzz-raw://5987dacec0e138854ec24be9fb2eb8aea6f201bc9f8e98e4eca2ad5b754a8b55",
+          "dweb:/ipfs/QmNrWWb9xyprPV8j279CEiiHkxvDag9i5ietHL2AN79z9T"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/PermitErrors.sol": {
+        "keccak256": "0xe255796f67b102e3a8f27764b4cc4332621890582b776f44b9bbe329f22a7e1b",
+        "urls": [
+          "bzz-raw://ee6e3e78e5e913ba5f11248a3569da9ba64fd0daba44daae4c4ddfb8792a82f5",
+          "dweb:/ipfs/QmdWM5gwGjvdkxGAGMEsmZxegwKJdkD2DbtKYT4mnvbrX7"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/SignatureTransfer.sol": {
+        "keccak256": "0xa2737074b0426c2989a0a69267c01ef7abf88e9148bc2edb6d2a42631ce3a6a9",
+        "urls": [
+          "bzz-raw://272ae09c4a98e41272ce535771a3cdac2513034c266d12fcca331941fe4bac83",
+          "dweb:/ipfs/QmUhKY49vj8iabs3xqtPpm59NdBNCESn1YhLowPD5BoT4w"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/interfaces/IAllowanceTransfer.sol": {
+        "keccak256": "0x37f0ac203b6ef605c9533e1a739477e8e9dcea90710b40e645a367f8a21ace29",
+        "urls": [
+          "bzz-raw://e0104d72aeaec1cd66cc232e7de7b7ead08608efcc179491b8a66387614670b0",
+          "dweb:/ipfs/QmfAZDyuNC9FXXbnJUwqHNwmAK6uRrXxtWEytLsxjskPsN"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/interfaces/IEIP712.sol": {
+        "keccak256": "0xfdccf2b9639070803cd0e4198427fb0df3cc452ca59bd3b8a0d957a9a4254138",
+        "urls": [
+          "bzz-raw://f7c936ac42ce89e827db905a1544397f8bdf46db34cdb6aa1b90dea42fdb4c72",
+          "dweb:/ipfs/QmVgurxo1N31qZqkPBirw9Z7S9tLYmv6jSwQp8R8ur2cBk"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/interfaces/IERC1271.sol": {
+        "keccak256": "0x0a546b8535127fb4a49d36d5f306fd5a8bbe6125a1852f935b9bb85a04c1acef",
+        "urls": [
+          "bzz-raw://4b99651e2df98e283a97c46d8d1ac4eff0d6a3618e25f7f85294472a670b541c",
+          "dweb:/ipfs/QmYRy5G8fXE8BfmyvGEbESEYZPPg3zJEFxHzR5GJZEMMTk"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/interfaces/ISignatureTransfer.sol": {
+        "keccak256": "0xe6df9966f8841dc3958ee86169c89de97e7f614c81c28b9dc947b12d732df64e",
+        "urls": [
+          "bzz-raw://3d4eafdee7f48c3be8350a94eb6edd0bfb2af2c105df65787a77174f356c0317",
+          "dweb:/ipfs/QmY1j2adeeAhNpn6cUuthemxGCdLXHTfyMh9yTKsY4mZ2d"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/libraries/Allowance.sol": {
+        "keccak256": "0x65ee20fb1a77d4e25dff2feb84027ff9096b065b6fc064c80f9eee49f1f9d498",
+        "urls": [
+          "bzz-raw://8f65d62fc64a55b6e3aad9932959ab3f47d701c45f95622215aca0ba076f1a7d",
+          "dweb:/ipfs/QmZjDb4Nq9pssFefg8X9bwJNJ4RJEPD8vCaFR2Ur2N4boD"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/libraries/PermitHash.sol": {
+        "keccak256": "0x54af80d9c3193934c6947c31f59b8f3d7918f83676fe92ed6136593ad591d478",
+        "urls": [
+          "bzz-raw://5264001770be2cdeb7651e4d22af7edbc4e16da6d38747efeb4f54b5472ca5c5",
+          "dweb:/ipfs/QmPvwau7DXw6stGQ14hpyTeLdYDYrrrdMnUfkQTPpMXQxz"
+        ],
+        "license": "MIT"
+      },
+      "lib/permit2/src/libraries/SignatureVerification.sol": {
+        "keccak256": "0x99f437ffe99aa1ff7885aec8b971f48efac00c6ebc59c02eec78c9ca850a5e30",
+        "urls": [
+          "bzz-raw://9365414bdb67813d4ef6c89fa152dff05fc2a64992a1a4f212fa414dbdee3eab",
+          "dweb:/ipfs/QmfJxSszF1rjmMoNXW5oQMo9gARMHAXYTu68fkZvdEu58i"
+        ],
+        "license": "MIT"
+      }
+    },
+    "version": 1
+  },
+  "id": 52
+}
